@@ -1,0 +1,56 @@
+name: Assemble binaries and deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64-transported binary files into their original bytes
+        run: |
+          python3 - <<'PY'
+          import json, base64, hashlib, os
+          manifest = json.load(open("_b64/binaries.json"))
+          for item in manifest:
+              data = base64.b64decode("".join(open(p).read().strip() for p in item["parts"]))
+              assert len(data) == item["size"], item["path"]
+              assert hashlib.sha256(data).hexdigest() == item["sha256"], item["path"]
+              os.makedirs(os.path.dirname(item["path"]) or ".", exist_ok=True)
+              with open(item["path"], "wb") as f:
+                  f.write(data)
+              print("decoded", item["path"], len(data))
+          print("decoded", len(manifest), "binary files")
+          PY
+          rm -rf _b64 _probe
+          rm -f build_index.py
+          touch .nojekyll
+          find . -type f -not -path './.git/*' | sort
+      - name: Configure GitHub Pages
+        id: cfg
+        continue-on-error: true
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

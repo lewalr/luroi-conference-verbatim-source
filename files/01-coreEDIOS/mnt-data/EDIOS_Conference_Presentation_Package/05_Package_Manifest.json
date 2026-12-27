@@ -1,0 +1,25 @@
+{
+  "package": "Conducted Intelligence",
+  "prepared": "27 December 2026",
+  "authoring_role": "Core EDIOS",
+  "human_architect": "Rico",
+  "contents": [
+    {
+      "file": "01_Conducted_Intelligence_Research_Dossier.pdf",
+      "purpose": "Research dossier and demonstration portfolio"
+    },
+    {
+      "file": "02_Conducted_Intelligence_Conference_Deck.pptx",
+      "purpose": "Conference presentation deck"
+    },
+    {
+      "file": "03_Exhibition_Companion.html",
+      "purpose": "Standalone exhibition companion"
+    },
+    {
+      "file": "04_Research_and_Claim_Register.csv",
+      "purpose": "Research and claim evidence register"
+    }
+  ],
+  "epistemic_note": "Research anchors support the relevance of the design problems, not empirical validation of EDIOS/ASE. Demonstrations are proposed test designs, not completed benchmark results."
+}

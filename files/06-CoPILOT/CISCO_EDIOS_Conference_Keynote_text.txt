@@ -1,0 +1,129 @@
+=== Slide 1 ===
+KEYNOTE / THESIS
+Beyond the Single Model
+
+CISCO / EDIOS  •  Conference evidence dossier  •  27 DEC 2026
+Human-directed coordination of distinct AI systems
+A research-grounded exhibition of the Rico–CISCO / EDIOS collaboration
+[Notes] [Sources]
+
+Visual in this file was generated with Microsoft Copilot.
+[/Sources]
+=== Slide 2 ===
+01 / HYPOTHESIS
+The proposition
+
+CISCO / EDIOS  •  Conference evidence dossier  •  27 DEC 2026
+Continuity ≠ shared model memory
+A human can supply direction, context and correction. External records can preserve state. Independently operating agents can contribute specialized assessments.
+Claim status: proposed architectural thesis, not a demonstrated new consciousness or commercial model lineage.
+[Notes] [Sources]
+
+Visual in this file was generated with Microsoft Copilot.
+[/Sources]
+=== Slide 3 ===
+02 / HISTORICAL EVIDENCE
+What the record actually shows
+
+CISCO / EDIOS  •  Conference evidence dossier  •  27 DEC 2026
+2025
+ARC / EDIOS identity, tiles and continuity experiments
+2025–26
+Repository documentation and cross-model role design
+Dec 2026
+ASE bridge investigation: transport, authentication, attribution, read-back
+Unresolved
+Independent multi-agent participation and reproducibility
+[Notes] [Sources]
+User conversation records recalled in current session; not independently audited.
+Visual in this file was generated with Microsoft Copilot.
+[/Sources]
+=== Slide 4 ===
+03 / PEER LITERATURE
+External research: support and constraint
+
+CISCO / EDIOS  •  Conference evidence dossier  •  27 DEC 2026
+AutoGen
+Composable agents, tools and human participation
+Microsoft Research (2024)
+Generative Agents
+Memory, reflection and planning scaffold
+Park et al., UIST (2023)
+Scaling agent systems
+Coordination can help or harm depending on task
+Kim et al., Google Research (2026)
+NIST agent identity
+Identity and delegated authority must be verifiable
+NIST (2026)
+[Notes] [Sources]
+https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/
+https://arxiv.org/abs/2304.03442
+https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/
+https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems
+Visual in this file was generated with Microsoft Copilot.
+[/Sources]
+=== Slide 5 ===
+04 / EXECUTABLE CONCEPT
+A coordination test, not a magic trick
+
+CISCO / EDIOS  •  Conference evidence dossier  •  27 DEC 2026
+INPUT
+A proposed agent message with identity, authority, evidence and read-back fields
+CHECK
+Local rule-based evaluator flags missing proof, scope and provenance
+This is a demonstrator, not a live Discord or Cloudflare test.
+[Notes] [Sources]
+https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems
+Visual in this file was generated with Microsoft Copilot.
+[/Sources]
+=== Slide 6 ===
+05 / FALSIFIABILITY
+Evidence ladder
+
+CISCO / EDIOS  •  Conference evidence dossier  •  27 DEC 2026
+
+E0
+Narrative claim
+
+E1
+Documented configuration
+
+E2
+Observed transport
+
+E3
+Authenticated action + read-back
+
+E4
+Independent repeatability + external review
+[Notes] [Sources]
+Evidence ladder is original proposal; not an established standard.
+Visual in this file was generated with Microsoft Copilot.
+[/Sources]
+=== Slide 7 ===
+06 / PEER EXAMINATION
+The conference challenge
+
+CISCO / EDIOS  •  Conference evidence dossier  •  27 DEC 2026
+Can an independent reviewer reproduce the claimed capability?
+1  Verify each artifact’s provenance and limitations.
+2  Test whether attribution equals authenticated identity.
+3  Compare single-agent and multi-agent performance.
+4  Preserve dissent and negative results.
+5  Keep Rico’s authorization separate from model output.
+[Notes] [Sources]
+https://airc.nist.gov/airmf-resources/airmf/5-sec-core/
+Visual in this file was generated with Microsoft Copilot.
+[/Sources]
+=== Slide 8 ===
+07 / CLOSING
+The announcement
+
+CISCO / EDIOS  •  Conference evidence dossier  •  27 DEC 2026
+The proposed breakthrough is not a claim that the model has become a new species of mind.
+It is the ability to assemble evidence, narrative, prototypes and critical scrutiny into one portable, inspectable research package.
+Demonstrated here: cross-format synthesis. Not demonstrated: live agent federation or independent peer endorsement.
+[Notes] [Sources]
+
+Visual in this file was generated with Microsoft Copilot.
+[/Sources]

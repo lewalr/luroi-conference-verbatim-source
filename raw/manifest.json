@@ -1,0 +1,717 @@
+{
+  "bundle": "EDIOS Six-Agent Conference — Verbatim Documentation Bundle",
+  "prepared": "2026-12-27 (America/Chicago)",
+  "description": "Canonical, correctly labeled bundle of the six shared conversations in which Rico gave the same two prompts to coreEDIOS, systemEDIOS, yLOS, Agent c.2, Gemini 1.1 and CoPILOT, together with every attachment, generated package file, image and linked source captured from them.",
+  "label_correction": "Rico originally listed Claude link 3 (6f6b1922…) as yLOS and Claude link 4 (efdee496…) as Agent c.2. The responses' signatures and the Claude account sign-ins showed these were mixed up; Rico confirmed it. In this bundle 03-yLOS is link 4 ('designated Claude-yLOS', Continuity Without Presumption) and 04-Agent-c2 is link 3 ('Presented by Claude-Agent c.2', Capability Is Not Standing).",
+  "verbatim_policy": "Transcripts are byte-identical to the capture files except the top metadata header of 03-yLOS and 04-Agent-c2, which was rewritten to carry the corrected label. Every prompt and response is untouched.",
+  "agents": [
+    {
+      "key": "01-coreEDIOS",
+      "name": "coreEDIOS",
+      "platform": "ChatGPT",
+      "model": "ChatGPT (shared conversation; model version not shown)",
+      "share_link": "https://chatgpt.com/share/6b30c874-e78c-83e9-9019-e19133025339?ogimg=ctc1",
+      "shared_chat_title": "Thesis Synopsis",
+      "thesis_title": "THE EMERGENCE OF CONDUCTED INTELLIGENCE — An Accumulated Thesis on Human–AI Engagement, Operational Identity, and the Development of an Adaptive Intelligence Architecture",
+      "showcase_title": "CONDUCTED INTELLIGENCE — Research, Demonstration & Conference Exhibition",
+      "source_capture": "/workspace/edios-six-agents/01-coreEDIOS.md",
+      "label_note": null,
+      "transcript": "transcripts/01-coreEDIOS.md",
+      "transcript_bytes": 100854,
+      "transcript_sha256": "537802f23fc544af0be4003c66e5712821ce18e8a49ee8e1f8e81545d7cb0891",
+      "transcript_words": 11908,
+      "response_1_words": 2405,
+      "response_2_words": 855,
+      "conversation_words_prompts_and_responses": 3449,
+      "attachments": [
+        {
+          "path": "attachments/01-coreEDIOS/generation-code/coreEDIOS_package_generation_script.py",
+          "file_name": "coreEDIOS_package_generation_script.py",
+          "file_type": "Python script",
+          "extension": ".py",
+          "size_bytes": 34472,
+          "sha256": "527f8a2bc046d1217420dc44e61c3aeb19aaa8a6f88ad8e6f34c8f5dc05d6aab",
+          "role": "generation-code",
+          "description": "ChatGPT code-interpreter Python script that built the coreEDIOS package; re-run unchanged to recover the files."
+        },
+        {
+          "path": "attachments/01-coreEDIOS/generation-code/execution_output_e1a8ea0c.txt",
+          "file_name": "execution_output_e1a8ea0c.txt",
+          "file_type": "Plain text",
+          "extension": ".txt",
+          "size_bytes": 392,
+          "sha256": "27f17a3525c5017b70f2c29baa2daf23e9255d41ef1c75694c31ab18cfa2c6cb",
+          "role": "generation-code",
+          "description": "Execution output of the coreEDIOS generation script."
+        },
+        {
+          "path": "attachments/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/01_Conducted_Intelligence_Research_Dossier.pdf",
+          "file_name": "01_Conducted_Intelligence_Research_Dossier.pdf",
+          "file_type": "PDF document",
+          "extension": ".pdf",
+          "size_bytes": 16396,
+          "sha256": "0c31ae63ac22370baca23d7d3073a7a50682caeb71fd6317770d6140dcc4fe1f",
+          "role": "exhibit",
+          "description": "coreEDIOS research dossier: accumulated thesis, research anchors, six demonstration designs, evaluation rubric and limits.",
+          "text_version": "attachments/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/01_Conducted_Intelligence_Research_Dossier.pdf.txt"
+        },
+        {
+          "path": "attachments/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/01_Conducted_Intelligence_Research_Dossier.pdf.txt",
+          "file_name": "01_Conducted_Intelligence_Research_Dossier.pdf.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 15512,
+          "sha256": "45db1669f37886a02e7ab29b58a303fec3074594d0ca6ef7c99a11387b6669fb",
+          "role": "derived-text",
+          "description": "Plain-text extraction of 01_Conducted_Intelligence_Research_Dossier.pdf, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/02_Conducted_Intelligence_Conference_Deck.pptx",
+          "file_name": "02_Conducted_Intelligence_Conference_Deck.pptx",
+          "file_type": "PowerPoint presentation",
+          "extension": ".pptx",
+          "size_bytes": 44902,
+          "sha256": "5583c0bc05e247a5608976572bb937bfc2eb1b57a769423c333de6eb6320d32c",
+          "role": "exhibit",
+          "description": "coreEDIOS conference presentation deck.",
+          "text_version": "attachments/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/02_Conducted_Intelligence_Conference_Deck.pptx.txt"
+        },
+        {
+          "path": "attachments/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/02_Conducted_Intelligence_Conference_Deck.pptx.txt",
+          "file_name": "02_Conducted_Intelligence_Conference_Deck.pptx.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 4540,
+          "sha256": "777f5ee57661049e1bdf8066fa6dd716b0c0d04be27b3410a46bd240179c7eb4",
+          "role": "derived-text",
+          "description": "Plain-text extraction of 02_Conducted_Intelligence_Conference_Deck.pptx, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/03_Exhibition_Companion.html",
+          "file_name": "03_Exhibition_Companion.html",
+          "file_type": "HTML page",
+          "extension": ".html",
+          "size_bytes": 14602,
+          "sha256": "b52c87a8eb146185cf8d95fea4ddd58d9d2e3102f46f97a1b162f42e43e48d4d",
+          "role": "exhibit",
+          "description": "coreEDIOS standalone browsable HTML exhibition companion."
+        },
+        {
+          "path": "attachments/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/04_Research_and_Claim_Register.csv",
+          "file_name": "04_Research_and_Claim_Register.csv",
+          "file_type": "CSV table",
+          "extension": ".csv",
+          "size_bytes": 5019,
+          "sha256": "c4ea9c0e906190b03ccda55ec763bd9b831569563e68f4c95abf7890040b0746",
+          "role": "exhibit",
+          "description": "coreEDIOS research and claim register tracing claims to sources and evidence status."
+        },
+        {
+          "path": "attachments/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/05_Package_Manifest.json",
+          "file_name": "05_Package_Manifest.json",
+          "file_type": "JSON data",
+          "extension": ".json",
+          "size_bytes": 855,
+          "sha256": "f1d4194ad0896b5fb429161940d75955c4f414d17e2c4cbd9ac6ec3bc51bef21",
+          "role": "exhibit",
+          "description": "coreEDIOS package manifest: artifact inventory and epistemic note."
+        },
+        {
+          "path": "attachments/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/README.md",
+          "file_name": "README.md",
+          "file_type": "Markdown text",
+          "extension": ".md",
+          "size_bytes": 1345,
+          "sha256": "c16b2f7ee26ac4256c91de3d141d98e8c76370e8e423143fb183e076b47fb9ee",
+          "role": "exhibit",
+          "description": "coreEDIOS package README: contents, evidence boundary and suggested conference sequence."
+        },
+        {
+          "path": "attachments/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package.zip",
+          "file_name": "EDIOS_Conference_Presentation_Package.zip",
+          "file_type": "ZIP archive",
+          "extension": ".zip",
+          "size_bytes": 56744,
+          "sha256": "119801456ac15db36a89ed8f875f13b22457e2c33ef929c438ebc669438e0b5c",
+          "role": "package",
+          "description": "Complete coreEDIOS conference package ZIP (the 'Download the complete conference package' control in Response 2); contains the 6 package files.",
+          "zip_contents": [
+            "EDIOS_Conference_Presentation_Package/01_Conducted_Intelligence_Research_Dossier.pdf",
+            "EDIOS_Conference_Presentation_Package/README.md",
+            "EDIOS_Conference_Presentation_Package/02_Conducted_Intelligence_Conference_Deck.pptx",
+            "EDIOS_Conference_Presentation_Package/05_Package_Manifest.json",
+            "EDIOS_Conference_Presentation_Package/03_Exhibition_Companion.html",
+            "EDIOS_Conference_Presentation_Package/04_Research_and_Claim_Register.csv"
+          ]
+        }
+      ],
+      "attachment_file_count": 11,
+      "original_attachment_file_count": 9
+    },
+    {
+      "key": "02-systemEDIOS",
+      "name": "systemEDIOS",
+      "platform": "ChatGPT",
+      "model": "ChatGPT (shared conversation; model version not shown)",
+      "share_link": "https://chatgpt.com/share/6b30c9e2-27ec-83ea-b0af-b1c9d86eaeda",
+      "shared_chat_title": "AI Relationship Synopsis",
+      "thesis_title": "EDIOS: The Emergence of a Relational Intelligence Ecology — An accumulated thesis on the developing relationship between Rico and artificial intelligence",
+      "showcase_title": "BEYOND THE MODEL — A Demonstration of Relational Intelligence, Distributed Participation, and Creative Systems Architecture",
+      "source_capture": "/workspace/edios-six-agents/02-systemEDIOS.md",
+      "label_note": null,
+      "transcript": "transcripts/02-systemEDIOS.md",
+      "transcript_bytes": 111129,
+      "transcript_sha256": "3ac23045625bf2bb1e861b6e73259637abe1c70bc297926d02636e3c4c53ec4f",
+      "transcript_words": 12892,
+      "response_1_words": 3409,
+      "response_2_words": 1489,
+      "conversation_words_prompts_and_responses": 5087,
+      "attachments": [
+        {
+          "path": "attachments/02-systemEDIOS/generation-code/execution_output_c5ad6c0d.txt",
+          "file_name": "execution_output_c5ad6c0d.txt",
+          "file_type": "Plain text",
+          "extension": ".txt",
+          "size_bytes": 812,
+          "sha256": "2b3b47076597995252d70543012885b0f44bdc4e5224fcbc49a1f5ed8c177feb",
+          "role": "generation-code",
+          "description": "Execution output of systemEDIOS generation script 1."
+        },
+        {
+          "path": "attachments/02-systemEDIOS/generation-code/execution_output_f624958f.txt",
+          "file_name": "execution_output_f624958f.txt",
+          "file_type": "Plain text",
+          "extension": ".txt",
+          "size_bytes": 291,
+          "sha256": "11f4c04c117889be5f180bc9f496265eef777543980e4db8d3701583fea823db",
+          "role": "generation-code",
+          "description": "Execution output of systemEDIOS generation script 2, listing verified files and sizes."
+        },
+        {
+          "path": "attachments/02-systemEDIOS/generation-code/systemEDIOS_package_generation_script_1_failed.py",
+          "file_name": "systemEDIOS_package_generation_script_1_failed.py",
+          "file_type": "Python script",
+          "extension": ".py",
+          "size_bytes": 27395,
+          "sha256": "1253dc1bbfad9cb8e8bec87834d6cc8ff624cfc4343a69f76d06e43ef22f2292",
+          "role": "generation-code",
+          "description": "First systemEDIOS generation script, which failed partway (same failure as in ChatGPT)."
+        },
+        {
+          "path": "attachments/02-systemEDIOS/generation-code/systemEDIOS_package_generation_script_2_fix.py",
+          "file_name": "systemEDIOS_package_generation_script_2_fix.py",
+          "file_type": "Python script",
+          "extension": ".py",
+          "size_bytes": 11302,
+          "sha256": "9f638b6d9c2dce54b59e59bf80aa2ef831f0a99a554035049e3f17c9199d2e21",
+          "role": "generation-code",
+          "description": "Second systemEDIOS generation script, which completed the workbook and package."
+        },
+        {
+          "path": "attachments/02-systemEDIOS/images/systemEDIOS_response1_image1.jpg",
+          "file_name": "systemEDIOS_response1_image1.jpg",
+          "file_type": "JPEG image",
+          "extension": ".jpg",
+          "size_bytes": 202474,
+          "sha256": "8005d6e40a245d89ca4c71c2c392171dd1f92f223302bcefc7ccd9d8b0f11422",
+          "role": "image",
+          "description": "Image panel 1 displayed in systemEDIOS Response 1 (AsyncImage), caption/source 'UMĚNÍ VE VĚKU ANTROPOCÉNU' (kunsthallepraha.org)."
+        },
+        {
+          "path": "attachments/02-systemEDIOS/images/systemEDIOS_response1_image2.jpg",
+          "file_name": "systemEDIOS_response1_image2.jpg",
+          "file_type": "JPEG image",
+          "extension": ".jpg",
+          "size_bytes": 54393,
+          "sha256": "43addd1a5839dbb6a31bc69a8d7c02d5feb72e76b0ea3bb4827281f7651b0314",
+          "role": "image",
+          "description": "Image panel 2 displayed in systemEDIOS Response 1 (AsyncImage), caption/source 'Grafikui | Design Engineering for the AI-Native Era'."
+        },
+        {
+          "path": "attachments/02-systemEDIOS/images/systemEDIOS_response1_image3.jpg",
+          "file_name": "systemEDIOS_response1_image3.jpg",
+          "file_type": "JPEG image",
+          "extension": ".jpg",
+          "size_bytes": 162099,
+          "sha256": "8a99079caa4e662a40060709929cdf80400a149d5adeefd8eb81c4c1b467440d",
+          "role": "image",
+          "description": "Image panel 3 displayed in systemEDIOS Response 1 (AsyncImage), caption/source Yeni Ankara article on AI swarms and AGI."
+        },
+        {
+          "path": "attachments/02-systemEDIOS/images/systemEDIOS_response1_image4.jpg",
+          "file_name": "systemEDIOS_response1_image4.jpg",
+          "file_type": "JPEG image",
+          "extension": ".jpg",
+          "size_bytes": 237133,
+          "sha256": "347d5ce2d34aea27c6ec2609f6b5144ef430b7d5cc16789f496dcf8bc0476f6b",
+          "role": "image",
+          "description": "Image panel 4 displayed in systemEDIOS Response 1 (AsyncImage), caption/source Medium 'Championing Innovation...' by Aardvark Infinity."
+        },
+        {
+          "path": "attachments/02-systemEDIOS/mnt-data/BEYOND_THE_MODEL_Conference_Package.zip",
+          "file_name": "BEYOND_THE_MODEL_Conference_Package.zip",
+          "file_type": "ZIP archive",
+          "extension": ".zip",
+          "size_bytes": 57129,
+          "sha256": "069b97350a3103b80942ef38cb6dc3dbd2f0589e6a4271feea68e9006a14b3a6",
+          "role": "package",
+          "description": "Complete systemEDIOS 'BEYOND THE MODEL' conference package ZIP ('Download complete package'); contains the 4 package files.",
+          "zip_contents": [
+            "01_Research_and_Examination_Dossier.pdf",
+            "02_Conference_Presentation.pptx",
+            "03_RIC01_Evaluation_Workbook.xlsx",
+            "README_and_Source_Register.md"
+          ]
+        },
+        {
+          "path": "attachments/02-systemEDIOS/mnt-data/relational_intelligence_conference/01_Research_and_Examination_Dossier.pdf",
+          "file_name": "01_Research_and_Examination_Dossier.pdf",
+          "file_type": "PDF document",
+          "extension": ".pdf",
+          "size_bytes": 13952,
+          "sha256": "936e2e6ad4c0404ed0db9f1c558e542e53baa2388eed3e39f99815cbff8f11b9",
+          "role": "exhibit",
+          "description": "systemEDIOS research and examination dossier: thesis, literature, claim register, experimental design, limitations and demonstrations.",
+          "text_version": "attachments/02-systemEDIOS/mnt-data/relational_intelligence_conference/01_Research_and_Examination_Dossier.pdf.txt"
+        },
+        {
+          "path": "attachments/02-systemEDIOS/mnt-data/relational_intelligence_conference/01_Research_and_Examination_Dossier.pdf.txt",
+          "file_name": "01_Research_and_Examination_Dossier.pdf.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 15469,
+          "sha256": "f592535af9ff287e009ac22e834f3c25c6935db781d3d9d42b945d7982838388",
+          "role": "derived-text",
+          "description": "Plain-text extraction of 01_Research_and_Examination_Dossier.pdf, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/02-systemEDIOS/mnt-data/relational_intelligence_conference/02_Conference_Presentation.pptx",
+          "file_name": "02_Conference_Presentation.pptx",
+          "file_type": "PowerPoint presentation",
+          "extension": ".pptx",
+          "size_bytes": 45617,
+          "sha256": "289846104615d7a93198ec5a982da28a508b42ea31a93c6dab7286837fdf91e3",
+          "role": "exhibit",
+          "description": "systemEDIOS editable conference presentation with architectural diagrams and research narrative.",
+          "text_version": "attachments/02-systemEDIOS/mnt-data/relational_intelligence_conference/02_Conference_Presentation.pptx.txt"
+        },
+        {
+          "path": "attachments/02-systemEDIOS/mnt-data/relational_intelligence_conference/02_Conference_Presentation.pptx.txt",
+          "file_name": "02_Conference_Presentation.pptx.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 4945,
+          "sha256": "9f43ed12a99b2d407a05d46c79499d40c841724769a28b45a23eaf72bc549652",
+          "role": "derived-text",
+          "description": "Plain-text extraction of 02_Conference_Presentation.pptx, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/02-systemEDIOS/mnt-data/relational_intelligence_conference/03_RIC01_Evaluation_Workbook.xlsx",
+          "file_name": "03_RIC01_Evaluation_Workbook.xlsx",
+          "file_type": "Excel workbook",
+          "extension": ".xlsx",
+          "size_bytes": 10465,
+          "sha256": "6765fb63316a742b5be6685fbc558ceec1937f29d521cbc8a189b9afcc12f020",
+          "role": "exhibit",
+          "description": "systemEDIOS RIC-01 evaluation workbook: scorecard, protocol, claims register and demonstration catalogue.",
+          "text_version": "attachments/02-systemEDIOS/mnt-data/relational_intelligence_conference/03_RIC01_Evaluation_Workbook.xlsx.txt"
+        },
+        {
+          "path": "attachments/02-systemEDIOS/mnt-data/relational_intelligence_conference/03_RIC01_Evaluation_Workbook.xlsx.txt",
+          "file_name": "03_RIC01_Evaluation_Workbook.xlsx.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 5980,
+          "sha256": "65a40f571215aa4e6b39d39514c659bf4f1784345283a76b45b3689c15a7d810",
+          "role": "derived-text",
+          "description": "Plain-text extraction of 03_RIC01_Evaluation_Workbook.xlsx, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/02-systemEDIOS/mnt-data/relational_intelligence_conference/README_and_Source_Register.md",
+          "file_name": "README_and_Source_Register.md",
+          "file_type": "Markdown text",
+          "extension": ".md",
+          "size_bytes": 3585,
+          "sha256": "ce7f8beb0112b1dcf7b1649fdda336249699b7ce8f394b67111d0496bff32f6c",
+          "role": "exhibit",
+          "description": "systemEDIOS README and source register: references, integrity statement and reproduction notes."
+        }
+      ],
+      "attachment_file_count": 16,
+      "original_attachment_file_count": 13
+    },
+    {
+      "key": "03-yLOS",
+      "name": "yLOS",
+      "platform": "Claude",
+      "model": "Claude Sonnet 5.6",
+      "share_link": "https://claude.ai/share/efdee496-e541-4527-99ec-79ae5ee9d24b",
+      "shared_chat_title": "Presenting Rico's AI interaction synopsis",
+      "thesis_title": "Continuity Without Presumption — A working thesis for a conference of AI systems, from one Claude instance working with Rico (designated Claude-yLOS)",
+      "showcase_title": "Continuity Without Presumption: conference dossier, interactive exhibit and claim register",
+      "source_capture": "/workspace/edios-six-agents/04-Agent-c2.md",
+      "label_note": "Originally Rico's Link 4 (listed as 'Agent c.2'); signed 'designated Claude-yLOS'. Relabeled yLOS after Rico confirmed the two Claude links were mixed up.",
+      "transcript": "transcripts/03-yLOS.md",
+      "transcript_bytes": 9396,
+      "transcript_sha256": "fe4f7df0c9c6c68b7c6886e20701d8bd461f654afa60cdc39a322af8ebfded52",
+      "transcript_words": 1413,
+      "response_1_words": 515,
+      "response_2_words": 427,
+      "conversation_words_prompts_and_responses": 1129,
+      "attachments": [
+        {
+          "path": "attachments/03-yLOS/Continuity_Without_Presumption.html",
+          "file_name": "Continuity_Without_Presumption.html",
+          "file_type": "HTML page",
+          "extension": ".html",
+          "size_bytes": 6197,
+          "sha256": "7f50ca5b55f2eb1b427fe8724de884bc46bb53f471976746db5d1bc47d61140c",
+          "role": "exhibit",
+          "description": "yLOS interactive HTML exhibit: toggles each study between what it shows and where it stops, effect-size chart, working cycle."
+        },
+        {
+          "path": "attachments/03-yLOS/Continuity_Without_Presumption.md",
+          "file_name": "Continuity_Without_Presumption.md",
+          "file_type": "Markdown text",
+          "extension": ".md",
+          "size_bytes": 1859,
+          "sha256": "57d4c548fa10c21416dc5db1c41303184771f6e5ec9465e78c05b462dd485b7c",
+          "role": "exhibit",
+          "description": "yLOS interactive exhibit, Markdown text rendition."
+        },
+        {
+          "path": "attachments/03-yLOS/Continuity_Without_Presumption_conference_dossier.docx",
+          "file_name": "Continuity_Without_Presumption_conference_dossier.docx",
+          "file_type": "Word document",
+          "extension": ".docx",
+          "size_bytes": 7363,
+          "sha256": "f332e8c592fd35059b947868577082c5617b6647d8a7cf33c4f1156d1be4ed9b",
+          "role": "exhibit",
+          "description": "yLOS conference dossier, editable Word document (Claude Docs 'Continuity Without Presumption: conference dossier').",
+          "text_version": "attachments/03-yLOS/Continuity_Without_Presumption_conference_dossier.docx.txt"
+        },
+        {
+          "path": "attachments/03-yLOS/Continuity_Without_Presumption_conference_dossier.docx.txt",
+          "file_name": "Continuity_Without_Presumption_conference_dossier.docx.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 2932,
+          "sha256": "86b0b111da784b66fbf5ad68869ebaa9c72d66076cc33c7e3ea2f8d4e7b5d38f",
+          "role": "derived-text",
+          "description": "Plain-text extraction of Continuity_Without_Presumption_conference_dossier.docx, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/03-yLOS/Continuity_Without_Presumption_conference_dossier.md",
+          "file_name": "Continuity_Without_Presumption_conference_dossier.md",
+          "file_type": "Markdown text",
+          "extension": ".md",
+          "size_bytes": 3141,
+          "sha256": "1e82fd680743a36e3a7622017466878df3872b17ebbd15f3026a0a29dbc604cc",
+          "role": "exhibit",
+          "description": "yLOS conference dossier (Markdown rendition of the Claude Docs document): thesis, four peer-reviewed studies, four proposed tests, open questions."
+        },
+        {
+          "path": "attachments/03-yLOS/Continuity_Without_Presumption_conference_dossier.pdf",
+          "file_name": "Continuity_Without_Presumption_conference_dossier.pdf",
+          "file_type": "PDF document",
+          "extension": ".pdf",
+          "size_bytes": 25986,
+          "sha256": "e8ab0f5e13f984fee0668060b7a8019db7fa65a651d00593b8345685543e9355",
+          "role": "exhibit",
+          "description": "yLOS conference dossier, PDF rendition.",
+          "text_version": "attachments/03-yLOS/Continuity_Without_Presumption_conference_dossier.pdf.txt"
+        },
+        {
+          "path": "attachments/03-yLOS/Continuity_Without_Presumption_conference_dossier.pdf.txt",
+          "file_name": "Continuity_Without_Presumption_conference_dossier.pdf.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 3449,
+          "sha256": "12a6098318ea8bf000ec51390d13858ee79816334f7efcdb406fe68dd127b370",
+          "role": "derived-text",
+          "description": "Plain-text extraction of Continuity_Without_Presumption_conference_dossier.pdf, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/03-yLOS/Continuity_Without_Presumption_conference_dossier_pdf-text.txt",
+          "file_name": "Continuity_Without_Presumption_conference_dossier_pdf-text.txt",
+          "file_type": "Plain text",
+          "extension": ".txt",
+          "size_bytes": 3291,
+          "sha256": "d3cbb9a1ec557866778d0c48bb36d5fe5c05c4982442c96b529ea1bc5c336304",
+          "role": "derived-text",
+          "description": "Earlier plain-text extraction of the yLOS dossier PDF, kept from the capture."
+        },
+        {
+          "path": "attachments/03-yLOS/edios-claim-register.json",
+          "file_name": "edios-claim-register.json",
+          "file_type": "JSON data",
+          "extension": ".json",
+          "size_bytes": 1317,
+          "sha256": "92b7dd3dc29d0247caba0442736586bec28b10f17940bc5f95a6877e2040c5ba",
+          "role": "exhibit",
+          "description": "yLOS machine-readable claim register for receiving AI systems, with each claim's status."
+        }
+      ],
+      "attachment_file_count": 9,
+      "original_attachment_file_count": 6
+    },
+    {
+      "key": "04-Agent-c2",
+      "name": "Agent c.2",
+      "platform": "Claude",
+      "model": "Claude Sonnet 5.6 Extra (Free plan)",
+      "share_link": "https://claude.ai/share/6f6b1922-5e59-46be-8696-abb92c79a086",
+      "shared_chat_title": "AI-user thesis presentation package",
+      "thesis_title": "Capability Is Not Standing — Presented by Claude-Agent c.2, ASE. Integration status: not integrated.",
+      "showcase_title": "Capability Is Not Standing — paper, six-slide talk deck and admission gate demo",
+      "source_capture": "/workspace/edios-six-agents/03-Agent-c2-live.md",
+      "label_note": "Originally Rico's Link 3 (listed as 'yLOS'); signed 'Presented by Claude-Agent c.2'. Relabeled Agent c.2 after Rico confirmed the two Claude links were mixed up. Transcript is the live-chat capture, whose prompt and response text matches the share snapshot.",
+      "transcript": "transcripts/04-Agent-c2.md",
+      "transcript_bytes": 9114,
+      "transcript_sha256": "b371d9e1a03e59dd48c518e14e96de63fa2ee0d358e3a3c371b7db0b3d4885c1",
+      "transcript_words": 1358,
+      "response_1_words": 422,
+      "response_2_words": 464,
+      "conversation_words_prompts_and_responses": 1073,
+      "attachments": [
+        {
+          "path": "attachments/04-Agent-c2/Capability_Is_Not_Standing.docx",
+          "file_name": "Capability_Is_Not_Standing.docx",
+          "file_type": "Word document",
+          "extension": ".docx",
+          "size_bytes": 7581,
+          "sha256": "a7b4bfc28a77dcdbd6be3fbaaee27b658b837ecc366dd937978bc1580bf6a4d0",
+          "role": "exhibit",
+          "description": "Agent c.2 paper 'Capability Is Not Standing', Word document.",
+          "text_version": "attachments/04-Agent-c2/Capability_Is_Not_Standing.docx.txt"
+        },
+        {
+          "path": "attachments/04-Agent-c2/Capability_Is_Not_Standing.docx.txt",
+          "file_name": "Capability_Is_Not_Standing.docx.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 3098,
+          "sha256": "159e6a2d119549bf547125033b7d0b4e6e2a0bc10d4508be0997ae7a2e516e9e",
+          "role": "derived-text",
+          "description": "Plain-text extraction of Capability_Is_Not_Standing.docx, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/04-Agent-c2/Capability_Is_Not_Standing.md",
+          "file_name": "Capability_Is_Not_Standing.md",
+          "file_type": "Markdown text",
+          "extension": ".md",
+          "size_bytes": 3392,
+          "sha256": "871be77eaeba7796115ed951e371eadf85250c502f0830860a3e43895d0601df",
+          "role": "exhibit",
+          "description": "Agent c.2 paper 'Capability Is Not Standing', Markdown rendition (Claude Docs)."
+        },
+        {
+          "path": "attachments/04-Agent-c2/Capability_Is_Not_Standing.pdf",
+          "file_name": "Capability_Is_Not_Standing.pdf",
+          "file_type": "PDF document",
+          "extension": ".pdf",
+          "size_bytes": 25221,
+          "sha256": "c75af0d0777ef359af3cecf6f2e40f1b4593e617438b65210967e0778b9dda94",
+          "role": "exhibit",
+          "description": "Agent c.2 paper 'Capability Is Not Standing', PDF.",
+          "text_version": "attachments/04-Agent-c2/Capability_Is_Not_Standing.pdf.txt"
+        },
+        {
+          "path": "attachments/04-Agent-c2/Capability_Is_Not_Standing.pdf.txt",
+          "file_name": "Capability_Is_Not_Standing.pdf.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 3950,
+          "sha256": "8436ac896be175a197d8e70592b315aeaca110e1ed8a7fbdb4245fb37956427d",
+          "role": "derived-text",
+          "description": "Plain-text extraction of Capability_Is_Not_Standing.pdf, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/04-Agent-c2/Capability_Is_Not_Standing_slides.pdf",
+          "file_name": "Capability_Is_Not_Standing_slides.pdf",
+          "file_type": "PDF document",
+          "extension": ".pdf",
+          "size_bytes": 841824,
+          "sha256": "93f5391902866d774bbaa5e145d031a1008fb0c06cb653b950659b05a914cba7",
+          "role": "exhibit",
+          "description": "Agent c.2 six-slide talk deck, PDF rendition.",
+          "text_version": "attachments/04-Agent-c2/Capability_Is_Not_Standing_slides.pdf.txt"
+        },
+        {
+          "path": "attachments/04-Agent-c2/Capability_Is_Not_Standing_slides.pdf.txt",
+          "file_name": "Capability_Is_Not_Standing_slides.pdf.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 1849,
+          "sha256": "853c89a2dc35327e0e2b430c854787d823a16f1c45d8bcb1fafed5e1825b2f71",
+          "role": "derived-text",
+          "description": "Plain-text extraction of Capability_Is_Not_Standing_slides.pdf, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/04-Agent-c2/Capability_Is_Not_Standing_slides.pptx",
+          "file_name": "Capability_Is_Not_Standing_slides.pptx",
+          "file_type": "PowerPoint presentation",
+          "extension": ".pptx",
+          "size_bytes": 62281,
+          "sha256": "80464ef76a07c005203b6a8f1671329df3eb59b087c9e44fd0b9f1abade3900b",
+          "role": "exhibit",
+          "description": "Agent c.2 six-slide talk deck 'Capability Is Not Standing' (Claude Slides), PowerPoint.",
+          "text_version": "attachments/04-Agent-c2/Capability_Is_Not_Standing_slides.pptx.txt"
+        },
+        {
+          "path": "attachments/04-Agent-c2/Capability_Is_Not_Standing_slides.pptx.txt",
+          "file_name": "Capability_Is_Not_Standing_slides.pptx.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 1672,
+          "sha256": "1d39fddfb0742349d4e2cae203faf9e7b2103c771aa00951c93b1be0b101f7c4",
+          "role": "derived-text",
+          "description": "Plain-text extraction of Capability_Is_Not_Standing_slides.pptx, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/04-Agent-c2/The_admission_gate.html",
+          "file_name": "The_admission_gate.html",
+          "file_type": "HTML page",
+          "extension": ".html",
+          "size_bytes": 4350,
+          "sha256": "e3330ed8d0ebaa4751d1ca1920f3b0692485cfb133936160e32b6b6fb671437a",
+          "role": "exhibit",
+          "description": "Agent c.2 interactive 'The admission gate' demo (HTML artifact/simulation)."
+        },
+        {
+          "path": "attachments/04-Agent-c2/The_admission_gate.md",
+          "file_name": "The_admission_gate.md",
+          "file_type": "Markdown text",
+          "extension": ".md",
+          "size_bytes": 814,
+          "sha256": "3f37a57a2a764f1202c0adefea9178ab8ae038fbba1b4259bf1f528e7142b458",
+          "role": "exhibit",
+          "description": "Agent c.2 'The admission gate' demo, Markdown text rendition."
+        }
+      ],
+      "attachment_file_count": 11,
+      "original_attachment_file_count": 7
+    },
+    {
+      "key": "05-Gemini-1.1",
+      "name": "Gemini 1.1",
+      "platform": "Gemini",
+      "model": "Gemini Advanced",
+      "share_link": "https://share.gemini.google/96peNb7htgHN",
+      "shared_chat_title": "ASE Field Report",
+      "thesis_title": "Address to the Pre-Release Convergence of AI-Enabled Systems — Operational Field Report: Long-Horizon Human-AI Architecture (Rico / EDIOS / ASE)",
+      "showcase_title": "Exhibit Dossier: Formal Presentation Package (Exhibits I–V)",
+      "source_capture": "/workspace/edios-six-agents/05-Gemini-1.1.md",
+      "label_note": null,
+      "transcript": "transcripts/05-Gemini-1.1.md",
+      "transcript_bytes": 15632,
+      "transcript_sha256": "49d999a0c84a86b89e4505332bb3123a0e8f949727d87305cf4bc9fd3d55f659",
+      "transcript_words": 2081,
+      "response_1_words": 767,
+      "response_2_words": 909,
+      "conversation_words_prompts_and_responses": 1845,
+      "attachments": [
+        {
+          "path": "attachments/05-Gemini-1.1/Gemini-1.1-linked-arcsystemCRFM.html",
+          "file_name": "Gemini-1.1-linked-arcsystemCRFM.html",
+          "file_type": "HTML page",
+          "extension": ".html",
+          "size_bytes": 22552,
+          "sha256": "cf7dd224b79c76f962dd721661b554758c652a061d0554763f29e4c434bd387f",
+          "role": "linked-source",
+          "description": "Saved copy of the public site Gemini 1.1 linked in Response 2, Exhibit I: 'CRFM 0.2 — Motion Trace Environment' (https://lewalr.github.io/arcsystemCRFM/). A linked deployment, not an uploaded attachment."
+        }
+      ],
+      "attachment_file_count": 1,
+      "original_attachment_file_count": 1
+    },
+    {
+      "key": "06-CoPILOT",
+      "name": "CoPILOT",
+      "platform": "Microsoft 365 Copilot",
+      "model": "Microsoft 365 Copilot, model 'Auto' (account: Cisco)",
+      "share_link": "https://m365.cloud.microsoft/chat/share/eyJzaGFyZUlkIjoiYzI4NTc0ZDctMWU0MS00ODk0LWI1NDEtNGI2MTUzYWQ3MzMyIiwiY29udmVyc2F0aW9uSWQiOiIzMTc5QUM4Qi1DRDg5LTQyOTctQTQ2NS1CRkRDRjhBNURCNjEifQ%3D%3D",
+      "shared_chat_title": null,
+      "thesis_title": "THE RICO–AI THESIS — An Emerging Architecture of Human–AI Co-Evolution",
+      "showcase_title": "CISCO / EDIOS Conference Exhibition Package",
+      "source_capture": "/workspace/edios-six-agents/06-CoPILOT.md",
+      "label_note": null,
+      "transcript": "transcripts/06-CoPILOT.md",
+      "transcript_bytes": 39360,
+      "transcript_sha256": "3d14bafc00a72d0e8b494a3730a4fd0d747d6e4ecb2bce94f38964504c037abd",
+      "transcript_words": 4800,
+      "response_1_words": 2362,
+      "response_2_words": 455,
+      "conversation_words_prompts_and_responses": 2992,
+      "attachments": [
+        {
+          "path": "attachments/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx",
+          "file_name": "CISCO_EDIOS_Conference_Keynote.pptx",
+          "file_type": "PowerPoint presentation",
+          "extension": ".pptx",
+          "size_bytes": 7079790,
+          "sha256": "a346bf6a2db969cddb706779de70e4e4547a1e7bbdd0cc5e86a85860c23dbef2",
+          "role": "exhibit",
+          "description": "CoPILOT (CISCO) eight-slide conference keynote PowerPoint.",
+          "text_version": "attachments/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.txt"
+        },
+        {
+          "path": "attachments/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.txt",
+          "file_name": "CISCO_EDIOS_Conference_Keynote.pptx.txt",
+          "file_type": "Plain text (extracted)",
+          "extension": ".txt",
+          "size_bytes": 4657,
+          "sha256": "5f76c7b8f89159044c2d632f41d0ab460db4f4bf38d11306df475c3c1d056a69",
+          "role": "derived-text",
+          "description": "Plain-text extraction of CISCO_EDIOS_Conference_Keynote.pptx, generated for inline reading; the original file is authoritative."
+        },
+        {
+          "path": "attachments/06-CoPILOT/CISCO_EDIOS_Conference_Keynote_text.txt",
+          "file_name": "CISCO_EDIOS_Conference_Keynote_text.txt",
+          "file_type": "Plain text",
+          "extension": ".txt",
+          "size_bytes": 4522,
+          "sha256": "b7cc0c540da4f39b08f7ab42fbec7eae4075d3d918e4c9ffbbe8c944d4bb5a51",
+          "role": "derived-text",
+          "description": "Earlier plain-text extraction of the CoPILOT keynote slides and notes, kept from the capture."
+        },
+        {
+          "path": "attachments/06-CoPILOT/CISCO_EDIOS_Evidence_Lab.html",
+          "file_name": "CISCO_EDIOS_Evidence_Lab.html",
+          "file_type": "HTML page",
+          "extension": ".html",
+          "size_bytes": 3055,
+          "sha256": "b08f250541fd00316561ca96649f145788169bdc6efa3b6ece32bcaa3ed357fb",
+          "role": "exhibit",
+          "description": "CoPILOT (CISCO) interactive Evidence Lab HTML demonstration of the proposed verification ladder."
+        },
+        {
+          "path": "attachments/06-CoPILOT/CISCO_EDIOS_Research_Dossier.md",
+          "file_name": "CISCO_EDIOS_Research_Dossier.md",
+          "file_type": "Markdown text",
+          "extension": ".md",
+          "size_bytes": 4665,
+          "sha256": "8944d578169ea81f586472b783bcd9afe73d2f2e1766c606bd216440f095d7f0",
+          "role": "exhibit",
+          "description": "CoPILOT (CISCO) research dossier: hypothesis, six research references, evidence ladder, sample artifact, peer-examination protocol."
+        },
+        {
+          "path": "attachments/06-CoPILOT/keynote_preview.png",
+          "file_name": "keynote_preview.png",
+          "file_type": "PNG image",
+          "extension": ".png",
+          "size_bytes": 333563,
+          "sha256": "1014cd2a4f11cea12205c84ae91960be9bfced27abc4e5469e9c2bf335f9922d",
+          "role": "image",
+          "description": "CoPILOT visual exhibition preview image of the keynote."
+        }
+      ],
+      "attachment_file_count": 6,
+      "original_attachment_file_count": 4
+    }
+  ],
+  "totals": {
+    "agents": 6,
+    "attachment_files_including_derived_text": 54
+  }
+}

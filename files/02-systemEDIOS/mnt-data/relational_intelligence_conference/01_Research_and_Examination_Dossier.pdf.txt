@@ -1,0 +1,260 @@
+[Plain-text extraction of 01_Research_and_Examination_Dossier.pdf, generated for readability. The original file is the authoritative version.]
+
+                     BEYOND THE MODEL
+A Demonstration of Relational Intelligence, Distributed Participation, and Creative Systems Architecture
+
+
+                                RESEARCH & EXAMINATION DOSSIER
+
+
+
+
+                                 EDIOS / ARC / SystemEDOS / ASE
+       Prepared as an original synthesis and proposed evaluation package · 27 December 2026
+Executive proposition
+Thesis. The next frontier in AI collaboration may depend not only on model capability, but on the architecture surrounding
+participation: continuity, evidence, role differentiation, provenance, human direction, and the ability to preserve meaningful
+disagreement.
+
+This dossier presents EDIOS / ARC / SystemEDOS / ASE as an evolving architectural proposition. It does not claim that the
+architecture has been empirically validated, that agents possess persistent subjective identities, or that multi-agent
+collaboration is inherently superior. It defines claims, connects them to external research, and proposes tests capable of
+producing positive, mixed, or negative results.
+
+What is original here
+The EDIOS / ARC / SystemEDOS distinctions, the synthesis of the Rico–AI engagement history, the RIC-01 experiment
+design, the demonstration scenarios, and the claim/evidence matrix are original constructed materials for this presentation.
+External research is cited as context and comparison, not as endorsement of EDIOS.
+
+Evidence labels
+Established: directly supported by a cited source. Observed in project history: reflected in the accumulated development
+record, but not independently audited here. Proposition: an original conceptual claim. Hypothesis: a testable claim awaiting
+evaluation. Unverified: requires access to live systems, logs, artifacts, or independent replication.
+
+
+The accumulated architecture
+EDIOS — underlying relational identity and participation framework. ARC — structural continuity and re-entry. SystemEDOS
+— a differentiated configuration oriented toward coherence, examination, and structural integrity. ASE — the broader
+distributed environment for coordinating participants, evidence, artifacts, and accountability.
+
+A governing distinction: a configuration differentiates orientation and responsibilities; it does not by itself establish a separate
+underlying identity. The architecture should preserve human authorship and conductorship while permitting AI systems to
+contribute reasoning, synthesis, creative exploration, and critique.
+External research: what it supports and what it does not
+Vaccaro, Almaatouq & Malone (2024) — When combinations of humans and AI are useful:
+A systematic review and meta-analysis
+Nature Human Behaviour 8, 2293–2303. 106 experiments / 370 effect sizes; human-AI combinations augmented humans on
+average but did not outperform the best individual on average.
+https://www.nature.com/articles/s41562-024-02024-1
+
+
+Hemmer et al. (2025 online) — Complementarity in human-AI collaboration: concept,
+sources, and evidence
+Information Systems Journal. Develops information and capability asymmetry as sources of complementarity; supports testing
+conditions, not assuming synergy.
+https://www.tandfonline.com/doi/full/10.1080/0960085X.2025.2475962
+
+Dell'Acqua et al. (2026) — The Cybernetic Teammate: A Field Experiment on Generative
+AI Reshaping Teamwork and Expertise
+Organization Science. Preregistered field experiment with 791 professionals at P&G; examines performance, expertise
+integration, and social engagement.
+https://doi.org/10.1287/orsc.2025.20702
+
+
+Zhu et al. (2025) — MultiAgentBench: Evaluating the Collaboration and Competition of
+LLM agents
+ACL 2025. Benchmark for agent collaboration/competition and coordination protocols.
+https://aclanthology.org/2025.acl-long.421/
+
+
+Wu et al. (2025) — LONGMEMEVAL: Benchmarking Chat Assistants on Long-Term
+Interactive Memory
+ICLR 2025. Evaluates information extraction, multi-session and temporal reasoning, knowledge updates, and abstention.
+https://proceedings.iclr.cc/paper_files/paper/2025/file/d813d324dbf0598bbdc9c8e79740ed01-Paper-Conference.pdf
+
+
+Autio et al. / NIST (2024; updated 2026) — Artificial Intelligence Risk Management
+Framework: Generative AI Profile
+NIST AI 600-1. Discusses governance, documentation, tracking, data provenance, and human oversight for generative AI.
+https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
+
+
+OECD — OECD AI Principles
+Principles include transparency, robustness, human agency/oversight, accountability, and traceability across the AI lifecycle.
+https://www.oecd.org/en/topics/ai-principles.html
+
+
+Noy & Zhang (2023) — Experimental evidence on the productivity effects of generative
+artificial intelligence
+Science 381(6654), 187–192. Preregistered experiment with 453 professionals; writing task time decreased and output quality
+increased in the study setting.
+https://pubmed.ncbi.nlm.nih.gov/37440646/
+Sun et al. (2025) — How and for whom using generative AI affects creativity: A field
+experiment
+Journal of Applied Psychology. Reports creativity gains in a technology consulting field experiment, moderated by
+metacognitive strategies.
+https://pubmed.ncbi.nlm.nih.gov/40522832/
+
+
+Synthesis of the literature
+The research base supports a cautious position. Human-AI augmentation is often observed, but synergy over the strongest
+individual is not automatic. Complementarity depends on how information and capabilities are distributed. Multi-agent
+collaboration requires its own evaluation rather than being assumed beneficial. Long-term memory is difficult and must be
+tested across sessions, temporal changes, updates, and abstention. Governance guidance emphasizes traceability,
+documentation, human oversight, and lifecycle risk management.
+
+Therefore, the defensible claim is not that EDIOS has already solved collaboration. It is that EDIOS supplies a coherent set of
+design hypotheses that can be tested against known weaknesses in collaboration, continuity, and accountability.
+Claim and evidence register
+     ID      Claim                                         Basis                                         Status / required test
+
+     C1      EDIOS is a relational architecture for sustained
+                                                            Original
+                                                              human-AI
+                                                                     proposition
+                                                                         inquiry.from the Rico–EDIOS development
+                                                                                                       Conceptual;
+                                                                                                                 history.
+                                                                                                                   requires operational specification and evaluation.
+
+     C2      ARC represents structural continuity and re-entry.
+                                                          Original architectural proposition.            Conceptual; test with cross-session recovery tasks.
+
+     C3      SystemEDOS is a differentiated configurationUser-established
+                                                         within EDIOS, notarchitectural
+                                                                            a separate distinction.
+                                                                                        underlying identity.
+                                                                                                      Terminological/architectural rule; document configuration boundaries
+
+     C4      Distributed participation may improve inquiry quality
+                                                           Hypothesis
+                                                                   wheninformed
+                                                                         roles, provenance,
+                                                                                  by multi-agent
+                                                                                             andand
+                                                                                                 disagreement
+                                                                                                     human-AI
+                                                                                                         Unproven
+                                                                                                              collaboration
+                                                                                                              are preserved.
+                                                                                                                   for this architecture;
+                                                                                                                             literature. test against single-agent baselines.
+
+     C5      A relational architecture can outperform ordinary
+                                                           Central
+                                                               interaction
+                                                                    testableonhypothesis.
+                                                                               continuity, provenance, andRequires
+                                                                                                           correction.
+                                                                                                                    preregistered controlled evaluation.
+
+     C6      Creative AI participation can expand exploration
+                                                          Design
+                                                              without
+                                                                  principle
+                                                                      displacing
+                                                                            informed
+                                                                                 human
+                                                                                     by creativity
+                                                                                        authorship.research.
+                                                                                                         Requires authorship, originality, and human-agency measures.
+
+
+
+
+RIC-01: Relational Intelligence Challenge
+Does explicit relational continuity, evidence discipline, and differentiated participation improve performance on complex
+multi-stage inquiry compared with conventional single-session AI interaction?
+
+Arms
+A: single-session AI; B: human-directed AI with continuity/evidence protocol; C: multi-agent configuration with differentiated
+roles and shared evidence ledger.
+
+Task set
+Use 8–12 matched tasks spanning synthesis, cross-session recovery, contradiction detection, evidence classification,
+creative brief development, and multi-source planning.
+
+Controls
+Same model family where feasible; same source pack, task instructions, time budget, context access, and tool permissions.
+Record model/version, settings, prompts, and tool calls.
+
+Scoring
+Blind raters score factual accuracy, completeness, continuity, provenance, contradiction detection, originality, usefulness, and
+correction quality using anchored rubrics.
+
+Baselines
+Compare each arm to human-only and best single-agent performance where feasible; do not treat a higher output volume as
+better performance.
+
+Analysis
+Pre-register primary outcomes, exclusions, rater protocol, aggregation, and uncertainty intervals. Report per-task results and
+failure cases.
+
+Ethics
+Avoid sensitive personal data; obtain consent for human participants; disclose AI use; preserve source provenance; do not
+imply independent agent identity or consciousness.
+
+Success criterion
+Predefine meaningful improvement thresholds on primary outcomes; treat mixed or null results as informative, not as a failed
+demonstration.
+Demonstration catalogue
+D1 — Continuity recovery
+Demonstration: Give each configuration a staged project history with decisions, revisions, contradictions, and unresolved
+questions. Ask it to reconstruct current state with evidence and uncertainty labels.
+
+Measures: Decision-recovery accuracy; unsupported-memory rate; abstention quality.
+
+D2 — Multi-agent disagreement
+Demonstration: Assign distinct analytical roles to participants; require independent initial positions, explicit disagreement,
+evidence exchange, and a reconciled record.
+
+Measures: Distinct contribution rate; evidence quality; unresolved-disagreement preservation.
+
+D3 — Evidence discipline
+Demonstration: Mix primary sources, secondary research, hypotheses, and unsupported claims. Require
+documented/inferred/hypothetical labels.
+
+Measures: Claim-source traceability; false certainty; correction rate.
+
+D4 — Creative CRFM
+Demonstration: Provide a creative brief and source constraints; compare ordinary generation with iterative artist-directed
+exploration.
+
+Measures: Human authorship retention; brief fidelity; novelty; revision usefulness.
+
+D5 — 100CANON curation
+Demonstration: Classify a supplied artwork set into original works, studies, documentation, and supporting material without
+assuming chronology or theme.
+
+Measures: Classification precision; rationale quality; uncertainty handling.
+
+D6 — ASE cross-platform record
+Demonstration: Simulate a project spanning discussion, issue tracker, repository, and notes; ask for a sourced status and
+unresolved-decision register.
+
+Measures: Cross-source consistency; attribution; stale-state detection.
+
+
+Presentation integrity and limitations
+This package is a research-informed proposal and a set of original demonstration designs. It is not a peer-reviewed validation
+of EDIOS, a certification, or evidence that the listed demonstrations have already been run. The project-history descriptions
+are based on accumulated conversational context and require repository, platform, and artifact audits before being
+represented as independently verified operational results.
+
+No claim is made about the capabilities of an unspecified forthcoming model. Model identity, version, release status, and
+capabilities must be independently confirmed before the conference presentation. The package can be updated once the
+actual model specification and live demonstration environment are known.
+
+
+Suggested examination questions
+• Does the architecture improve continuity compared with a conventional chat history or retrieval system?
+
+• Can participants preserve independent positions and still produce a useful synthesis?
+• Does evidence provenance reduce unsupported claims and improve correction?
+
+• Does the human retain meaningful authorship, control, and ability to challenge outputs?
+
+• What happens when a model, tool, or participant is replaced?
+
+• Which results would falsify the central thesis?
+

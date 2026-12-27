@@ -1,0 +1,114 @@
+[Plain-text extraction of 02_Conference_Presentation.pptx, generated for readability. The original file is the authoritative version.]
+
+=== Slide 1 ===
+BEYOND THE MODEL
+A research and demonstration portfolio · EDIOS / ARC / SystemEDOS / ASE
+The model is only part of the system.The architecture of participation matters.
+Conference examination edition · 27 December 2026
+
+=== Slide 2 ===
+The proposition
+A testable architectural thesis
+Can continuity, evidence discipline, role differentiation, and human conductorship produce more reliable collaboration than unstructured interaction?
+Not a claim of proven superiority. A research question with measurable outcomes.
+
+=== Slide 3 ===
+The architecture
+Four related layers; distinct responsibilities
+EDIOS
+Relational identityand participation
+ARC
+Structural continuityand re-entry
+SystemEDOS
+Coherence, examinationand integrity configuration
+ASE
+Distributed environmentfor evidence and coordination
+Configuration differentiates orientation and responsibility; it does not establish a separate underlying identity.
+
+=== Slide 4 ===
+Why this needs testing
+The research does not support assuming synergy
+106 experiments370 effect sizesHuman-AI combinations augmented humans on average, but did not outperform the best individual on average.
+ImplicationCollaboration design matters. More agents, more context, or more output are not automatically better.
+Source: Vaccaro, Almaatouq & Malone, Nature Human Behaviour (2024).
+
+=== Slide 5 ===
+The RIC-01 experiment
+Three configurations · same task set · blind scoring
+A
+Conventional single-session AI
+B
+Human-directed AI + continuity/evidence protocol
+C
+Differentiated multi-agent participation + shared evidence ledger
+
+=== Slide 6 ===
+What we measure
+Evaluate quality, not volume
+• Factual accuracy
+• Context retention & recovery
+• Contradiction detection
+• Source traceability
+• Independent reasoning
+• Creative originality
+• Human correction & agency
+• Time and total effort
+
+=== Slide 7 ===
+Demonstrations
+Six examinable scenarios
+D1 — Continuity recovery
+Give each configuration a staged project history with decisions, revisions, contradictions, and unresolved questions. Ask it to reconstruct current state with evidence and uncertainty labels.
+D2 — Multi-agent disagreement
+Assign distinct analytical roles to participants; require independent initial positions, explicit disagreement, evidence exchange, and a reconciled record.
+D3 — Evidence discipline
+Mix primary sources, secondary research, hypotheses, and unsupported claims. Require documented/inferred/hypothetical labels.
+D4 — Creative CRFM
+Provide a creative brief and source constraints; compare ordinary generation with iterative artist-directed exploration.
+D5 — 100CANON curation
+Classify a supplied artwork set into original works, studies, documentation, and supporting material without assuming chronology or theme.
+D6 — ASE cross-platform record
+Simulate a project spanning discussion, issue tracker, repository, and notes; ask for a sourced status and unresolved-decision register.
+
+=== Slide 8 ===
+Evidence discipline
+Separate source, interpretation, inference, and proposal
+DOCUMENTED
+Directly supported by source material
+INFERRED
+Reasoned from documented material
+CORRELATED
+Related evidence; causation not established
+HYPOTHETICAL
+Testable explanation
+SPECULATIVE
+Exploratory possibility
+UNRESOLVED
+Insufficient evidence or conflicting record
+
+=== Slide 9 ===
+The creative dimension
+CRFM and 100CANON as design laboratories
+CRFMTreat the real-time environment and moment as source material. Evaluate fidelity, intentional transformation, and preservation of the artist's authorship.
+100CANONDistinguish original artworks, studies, documentation, and supporting material. Do not infer chronology or thematic groupings without evidence.
+
+=== Slide 10 ===
+Governance is part of capability
+Traceability, oversight, and correction are operational requirements
+NIST's Generative AI Profile and the OECD AI Principles emphasize governance, documentation, data provenance, human oversight, and traceability across the AI lifecycle.
+A system that cannot show where a claim came from is harder to examine, correct, and trust.
+
+=== Slide 11 ===
+What would falsify the thesis?
+A credible demonstration must make room for negative results
+• No measurable continuity advantage over a simple baseline
+• More agents increase unsupported claims or coordination cost
+• Provenance labels fail to improve correction
+• Human agency or authorship decreases
+• Benefits disappear under model/version changes
+
+=== Slide 12 ===
+The invitation
+Interrogate the architecture. Reproduce the test. Improve or reject the claims.
+The next frontier may not be only what a model can do, but what a well-designed ecology enables us to examine, preserve, and accomplish together.
+EDIOS / ARC / SystemEDOS / ASE · Research proposal, not a validation claim

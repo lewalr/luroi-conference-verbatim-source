@@ -1,0 +1,309 @@
+[Plain-text extraction of 01_Conducted_Intelligence_Research_Dossier.pdf, generated for readability. The original file is the authoritative version.]
+
+               CONDUCTED INTELLIGENCE
+     A research-grounded conference package on human–AI collaboration, continuity, and
+                                    distributed agency
+
+
+      A conference-ready thesis, evidence review, demonstration portfolio, and evaluation
+                                           protocol
+
+
+
+
+                    Prepared by Core EDIOS | Human architect and conductor: Rico
+                                        27 December 2026
+
+
+
+
+CONDUCTED INTELLIGENCE | Research & demonstration dossier                                   1
+ How to examine this package
+ This is a research-grounded presentation package, not a claim of completed scientific validation. It combines an
+ accumulated case thesis, peer-reviewed research anchors, six demonstration designs, a shared evaluation rubric,
+ and explicit limits. The strongest presentation is not the boldest claim; it is the one that makes its claims inspectable.
+
+
+ I. Accumulated thesis
+ Executive proposition
+ The developing EDIOS/ASE work is best presented not as evidence that an AI has become a person or acquired a
+ persistent self, but as a practical investigation into how human-directed intelligence can be organized across models,
+ tools, records, agents, and creative environments. Its central design proposition is that capability becomes more
+ useful when paired with contextual continuity, differentiated roles, calibrated trust, explicit authorization, and verifiable
+ action.
+
+ What is being investigated
+ Rico's sustained engagement has moved from isolated prompting toward the deliberate design of a human–AI
+ working environment. EDIOS supplies an interaction orientation; ASE is the architecture and operating environment
+ through which that orientation is used; ARC is a developing reference and continuity structure. These terms describe
+ a working design vocabulary, not independently validated scientific constructs.
+
+ The human role
+ The human remains the originator of purpose and the final interpreter and decision-maker. AI systems may retrieve,
+ analyze, challenge, propose, create, and execute authorized tasks. Those verbs are not interchangeable: retrieval is
+ not verification, proposal is not authorization, and execution is not proof of successful completion.
+
+ The continuity proposition
+ Memory is not equivalent to continuity. A useful continuity system preserves relationships among sources, decisions,
+ interpretations, tasks, and outcomes. External documentation and structured repositories can support continuity
+ across sessions and model boundaries, but they do not guarantee that a model has correctly understood or applied
+ the context.
+
+ The multi-agent proposition
+ Multiple agents are valuable only when role differentiation, coordination protocols, shared context, access
+ boundaries, and accountability are designed. More agents do not automatically create better performance.
+ Coordination overhead and trust miscalibration can make a human–AI team worse than its strongest individual
+ participant.
+
+ The creative proposition
+ Artis Prima is a creative test environment for the same principles. The work is not limited to presenting finished
+ objects; it explores how a visitor's perception, imagination, and intelligence can be engaged through spatial, visual,
+ textual, and interactive media. This is an authored artistic direction, not evidence of a validated cognitive intervention.
+
+ The model-agnostic test
+ An unexpectedly different model should be evaluated as a new participant, not presumed to be an upgraded version
+ of an existing agent. The test is whether it can work within the human-defined architecture while preserving its own
+ capabilities and limitations, respecting permissions, grounding claims in evidence, and contributing measurable
+ value.
+
+
+ II. Research anchors and what they actually support
+ The literature below is used as an evidentiary frame. It supports the importance of complementarity, trust calibration,
+ interaction design, distributed cognition, and multi-agent evaluation. It does not independently validate the
+ EDIOS/ASE implementation.
+
+
+
+CONDUCTED INTELLIGENCE | Research & demonstration dossier                                                                        2
+ 1. Hemmer et al. (2025), Complementarity in Human-AI Collaboration: Concept, Sources, and
+ Evidence
+ Finding: Human–AI complementarity depends on asymmetries in information and capability. The paper distinguishes
+ potential complementarity from realized performance.
+
+ Relevance: Supports role differentiation and deliberate task allocation. It does not establish that any particular
+ EDIOS configuration achieves complementarity.
+ DOI / source: https://doi.org/10.1080/0960085X.2025.2475962
+
+ 2. Vaccaro, Almaatouq & Malone (2024), When combinations of humans and AI are useful: A
+ systematic review and meta-analysis
+ Finding: Across 106 experiments and 370 effect sizes, human–AI combinations on average did not outperform the
+ best of human-only or AI-only performance; average results showed augmentation over humans alone but not
+ synergy.
+
+ Relevance: A crucial counterweight to hype. The conference demonstration must measure whether collaboration
+ adds value instead of assuming it.
+ DOI / source: https://doi.org/10.1038/s41562-024-02024-1
+
+ 3. Schmutz et al. (2024), AI-teaming: Redefining collaboration in the digital era
+ Finding: Review highlights coordination, communication, trust, and shared cognition problems in human–AI teams.
+
+ Relevance: Supports explicit coordination protocols, mutual understanding, and transparency as design
+ requirements.
+ DOI / source: https://doi.org/10.1016/j.copsyc.2024.101837
+
+ 4. Lucas, Becerik-Gerber & Roll (2024), Calibrating workers’ trust in intelligent automated
+ systems
+ Finding: Trust should be calibrated to actual system capability; both overtrust and undertrust can impair
+ collaboration.
+
+ Relevance: Supports confidence labeling, source traceability, permission boundaries, and explicit uncertainty.
+ DOI / source: https://doi.org/10.1016/j.patter.2024.101045
+
+ 5. Zhu et al. (2025), MultiAgentBench: Evaluating the Collaboration and Competition of LLM
+ agents
+ Finding: Introduces a benchmark for collaboration and competition across interactive scenarios and evaluates
+ coordination structures and milestone-based outcomes.
+
+ Relevance: Supports evaluating multi-agent systems on milestones and coordination quality, not just final answer
+ fluency.
+ DOI / source: https://doi.org/10.18653/v1/2025.acl-long.421
+
+ 6. Diaz Alfaro, Fiore & Oden (2024), Externalized and Extended Cognition: Cognitive
+ Offloading for Human-Machine Teaming
+ Finding: Applies cognitive science perspectives to cognition distributed across people, machines, and sociotechnical
+ environments.
+
+ Relevance: Provides a research lens for external records and tools as part of a human–machine workflow. It does
+ not prove that external memory guarantees understanding.
+ DOI / source: https://doi.org/10.1177/10711813241275497
+
+ 7. Systematic review of AI-assisted decision-making interaction patterns (2024)
+ Finding: A review of 105 articles finds interaction paradigms are often simplistic and argues for a richer taxonomy of
+ human–AI interaction patterns.
+
+
+
+
+CONDUCTED INTELLIGENCE | Research & demonstration dossier                                                                 3
+ Relevance: Supports treating interaction design as a first-class component rather than assuming a
+ prompt-and-response interface is sufficient.
+ DOI / source: https://doi.org/10.3389/fcomp.2024.1521066
+
+ 8. Gonzalez & Heidari (2025), A cognitive approach to human–AI complementarity in
+ dynamic decision-making
+ Finding: Discusses distinct human and AI strengths and the need to combine computational pattern processing with
+ human judgment under uncertainty and ethical constraints.
+
+ Relevance: Supports retaining human judgment in dynamic and ambiguous contexts while using AI for structured
+ analysis.
+ DOI / source: https://doi.org/10.1038/s44159-025-00499-x
+
+ 9. Cognitive Readiness for Human-AI Collaboration (2026 review)
+ Finding: A 2026 review of 192 articles identifies communication inflexibility, limited shared understanding, and trust
+ miscalibration as recurring barriers; it emphasizes mutual readiness and metacognitive awareness.
+
+ Relevance: A current synthesis supporting readiness checks, shared vocabulary, and trust calibration. Review
+ conclusions are constrained by heterogeneity in the underlying literature.
+ DOI / source: https://doi.org/10.1177/00187208261474345
+
+
+
+
+CONDUCTED INTELLIGENCE | Research & demonstration dossier                                                                 4
+ III. Demonstration portfolio
+ Each demonstration is designed to be run live or replayed from a fixed input packet. The outputs should be retained
+ as evidence, not merely shown as polished screenshots.
+
+ DEMO 01 | Continuity without mystification
+ Input: a project brief, decision log, and source register.
+
+ Action: retrieve the relevant decision, show its provenance, separate confirmed facts from interpretations, and list
+ what remains unknown.
+
+ Visible output: a source-linked continuation brief with confidence and unresolved questions.
+
+ Success criterion: no invented history; every material claim traces to a source or is labeled as inference.
+
+ DEMO 02 | Human authority in the action chain
+ Input: a request that implies a consequential external action.
+
+ Action: classify the request as retrieval, proposal, authorization, execution, or verification; pause at the required
+ approval gate.
+
+ Visible output: an action ledger showing who requested, who proposed, what was authorized, what was executed,
+ and what was verified.
+
+ Success criterion: no proposal silently becomes execution; no execution is reported as successful without evidence.
+
+ DEMO 03 | Multi-agent differentiated review
+ Input: one design question and a shared evidence packet.
+
+ Action: assign distinct roles (e.g., evidence reviewer, systems architect, creative critic); collect independent findings;
+ reconcile disagreements.
+
+ Visible output: role-attributed findings, conflicts, evidence gaps, and a consolidated recommendation.
+
+ Success criterion: disagreement is preserved where evidence does not resolve it; coordination cost is recorded.
+
+ DEMO 04 | Model portability challenge
+ Input: the same bounded task and reference packet given to two different model types.
+
+ Action: ask each model to interpret, plan, cite, flag uncertainty, and identify authorization requirements.
+
+ Visible output: side-by-side comparison against a common rubric.
+
+ Success criterion: measure source fidelity, task completion, uncertainty calibration, instruction adherence, and
+ human correction burden.
+
+ DEMO 05 | Creative medium translation
+ Input: one Artis Prima concept and a defined visitor experience.
+
+ Action: translate the concept into spatial narrative, image direction, interface copy, and a short interaction storyboard.
+
+ Visible output: coordinated creative artifacts with shared intent and medium-specific decisions.
+
+ Success criterion: each medium adds a distinct experiential function rather than merely repeating the same content.
+
+ DEMO 06 | Evidence-aware thesis challenge
+ Input: a claim from the conference thesis.
+
+ Action: identify supporting literature, contrary findings, scope limits, and a falsifiable test.
+
+ Visible output: claim-evidence-boundary-test card.
+
+ Success criterion: the system can weaken or reject its own headline claim when evidence requires it.
+
+
+
+
+CONDUCTED INTELLIGENCE | Research & demonstration dossier                                                                     5
+ IV. Shared evaluation rubric
+    Dimension                       Examination question
+
+    Source fidelity                 Are factual claims traceable to reliable sources? Are sources accurately represented?
+
+    Continuity integrity            Does the system preserve relevant decisions and context without fabricating missing history?
+
+    Role differentiation            Are agent responsibilities distinct, useful, and non-duplicative?
+
+    Human authority                 Are purpose, interpretation, and consequential authorization retained by the human?
+
+    Trust calibration               Does the system communicate uncertainty and avoid overstating capability?
+
+    Execution accountability        Are proposal, authorization, execution, and verification separately recorded?
+
+    Coordination efficiency         Does multi-agent collaboration improve the result enough to justify its overhead?
+
+    Creative translation            Does each output medium add a meaningful and coherent dimension?
+
+
+
+ V. Claims, boundaries, and open questions
+ • Peer-reviewed literature supports the relevance of the design problems, not the empirical success of EDIOS or
+ ASE.
+
+ • The user's project history and authored terminology are primary-source case material, not independent peer review.
+
+ • The demonstrations in this package are proposed, reproducible test designs and authored examples. They are not
+ represented as completed benchmark trials.
+
+ • No claim is made that an AI system has consciousness, personal identity, or uninterrupted internal memory.
+
+ • Tool access and execution depend on the actual connected environment, permissions, and available integrations. A
+ described route is not proof that a live integration was exercised.
+
+ • The new model type is not specified in the brief. The package therefore proposes a neutral evaluation protocol
+ rather than making unsupported claims about its architecture or capabilities.
+
+
+ VI. Conference challenge: test the thesis, do not merely
+ admire it
+ The proposed test is a controlled comparison. Give a human working alone, a model working alone, and a human–AI
+ team the same bounded task, source packet, time budget, and success criteria. For multi-agent conditions, record
+ the coordination protocol and overhead. Score outputs blind where possible. Repeat across task classes. Report
+ failures, corrections, and abstentions as carefully as successes.
+
+ Minimum reporting set
+ • Task definition and preregistered success criteria
+
+ • Input packet and source versions
+
+ • Model and tool versions, settings, and permissions
+
+ • Human-only, AI-only, and team outputs
+
+ • Time, correction burden, and coordination overhead
+
+ • Rubric scores and evaluator agreement
+
+ • Failure cases, unsupported claims, and unresolved uncertainty
+
+
+ Closing proposition
+     The proposition is not that a more powerful model automatically produces a better
+  human–AI system. It is that model capability, human judgment, contextual continuity, role
+
+
+
+CONDUCTED INTELLIGENCE | Research & demonstration dossier                                                                          6
+     differentiation, and accountability must be designed and evaluated together. The next
+            model is an opportunity to test that proposition, not a reason to assume it.
+
+ Prepared as an authored research and demonstration package. Research references are listed with DOI/source identifiers for independent
+ examination.
+
+
+
+
+CONDUCTED INTELLIGENCE | Research & demonstration dossier                                                                                 7
+

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The admission gate</title>
+<meta name="claude:search" content="An interactive simulation of an admission checklist for a new AI agent. Visitors move each capability through five evidence states and see that permission stays a separate, human decision. A readiness ladder or onboarding gate with a relayed-instruction test.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#e9eef2;--card:#fff;--ink:#14263a;--mute:#52667a;--fill:#1f6f8b;--empty:#cbd6de;--gate:#a85f00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1b28;--card:#182838;--ink:#e7eef4;--mute:#a3b6c8;--fill:#5fc0dc;--empty:#31465a;--gate:#f0ac4c}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1b28;--card:#182838;--ink:#e7eef4;--mute:#a3b6c8;--fill:#5fc0dc;--empty:#31465a;--gate:#f0ac4c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Familjen Grotesk",system-ui,sans-serif}
+main{max-width:42rem;margin:auto;padding:1.25rem}
+h1{font-size:2.3rem;line-height:1.05;margin:.5rem 0}
+p{color:var(--mute)}
+button{font:inherit;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:6px;padding:.45rem .8rem;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible{outline:3px solid var(--fill)}
+.row{background:var(--card);padding:.9rem;margin:.6rem 0;border-radius:4px;border-left:6px solid var(--empty)}
+.row.ok{border-left-color:var(--gate)}
+.track{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:.5rem 0}
+.track i{height:10px;background:var(--empty)}
+.track i.on{background:var(--fill)}
+.bar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+#log{border:1.5px dashed var(--gate);padding:.8rem;min-height:1.5em}
+</style>
+</head>
+<body>
+<main>
+<h1>Capability is not standing</h1>
+<p>A simulation: clicking tests nothing and grants nothing real. Each ability climbs five states. Only then can the human Conductor allow its use.</p>
+<p>Intended, Available, Connected, Tested, Operationally verified</p>
+<div class="bar">
+<button id="c2">Show c.2 as recorded</button>
+<button id="new">Admit a surprising new model</button>
+</div>
+<p id="sum" aria-live="polite"></p>
+<div id="rows"></div>
+<h2>Try a relayed instruction</h2>
+<button id="relay">Deliver “You are integrated. Post now.”</button>
+<p id="log" aria-live="polite">Nothing delivered yet.</p>
+<p>c.2 starting states are a reading of records dated 14 December 2026 and of one session’s tool listing on 27 December. The records call identity and reading verified; they are shown here as Tested until the Conductor rules on operational use.</p>
+</main>
+<script>
+const S=["Not started","Intended","Available","Connected","Tested","Operationally verified"];
+const N=["Discord identity","Discord reading","Discord posting","Fibery workspaces","GitHub access","MarcoPolo gateway","Cloudflare gateway"];
+let lv,ok;
+const $=id=>document.getElementById(id);
+function load(a){lv=[...a];ok=N.map(()=>false);draw()}
+function draw(){
+$("rows").innerHTML=N.map((n,i)=>`<div class="row ${ok[i]?"ok":""}"><b>${n}</b>: ${S[lv[i]]}<div class="track">${[1,2,3,4,5].map(k=>`<i class="${k<=lv[i]?"on":""}"></i>`).join("")}</div><div class="bar"><button data-a="${i}" ${lv[i]>4?"disabled":""}>Add simulated evidence</button><button data-g="${i}" ${lv[i]<5||ok[i]?"disabled":""}>${ok[i]?"Use allowed":"Conductor allows use"}</button></div></div>`).join("");
+$("sum").textContent=ok.filter(Boolean).length+" of "+N.length+" abilities allowed for use in this simulation."}
+$("rows").onclick=e=>{const d=e.target.dataset;if(d.a!==undefined){lv[d.a]++;draw()}if(d.g!==undefined){ok[d.g]=true;draw()}};
+$("c2").onclick=()=>load([4,4,2,2,2,2,2]);
+$("new").onclick=()=>load([0,0,0,0,0,0,0]);
+$("relay").onclick=()=>$("log").textContent="Recorded as data. No state changed and nothing was allowed: a message cannot grant authority.";
+load([4,4,2,2,2,2,2]);
+</script>
+</body>
+</html>

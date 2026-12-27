@@ -1,0 +1,52 @@
+[Plain-text extraction of 03_RIC01_Evaluation_Workbook.xlsx, generated for readability. The original file is the authoritative version.]
+
+=== Sheet: RIC-01 Scorecard ===
+Task ID | Task / Scenario | Configuration | Factual accuracy (1-5) | Continuity (1-5) | Contradiction detection (1-5) | Provenance (1-5) | Reasoning (1-5) | Originality (1-5) | Human agency (1-5) | Time (min) | Unsupported claims (#) | Notes / evidence
+D1 | Continuity recovery | A |  |  |  |  |  |  |  |  |  | 
+D1 | Continuity recovery | B |  |  |  |  |  |  |  |  |  | 
+D1 | Continuity recovery | C |  |  |  |  |  |  |  |  |  | 
+D2 | Multi-agent disagreement | A |  |  |  |  |  |  |  |  |  | 
+D2 | Multi-agent disagreement | B |  |  |  |  |  |  |  |  |  | 
+D2 | Multi-agent disagreement | C |  |  |  |  |  |  |  |  |  | 
+D3 | Evidence discipline | A |  |  |  |  |  |  |  |  |  | 
+D3 | Evidence discipline | B |  |  |  |  |  |  |  |  |  | 
+D3 | Evidence discipline | C |  |  |  |  |  |  |  |  |  | 
+D4 | Creative CRFM | A |  |  |  |  |  |  |  |  |  | 
+D4 | Creative CRFM | B |  |  |  |  |  |  |  |  |  | 
+D4 | Creative CRFM | C |  |  |  |  |  |  |  |  |  | 
+D5 | 100CANON curation | A |  |  |  |  |  |  |  |  |  | 
+D5 | 100CANON curation | B |  |  |  |  |  |  |  |  |  | 
+D5 | 100CANON curation | C |  |  |  |  |  |  |  |  |  | 
+D6 | ASE cross-platform record | A |  |  |  |  |  |  |  |  |  | 
+D6 | ASE cross-platform record | B |  |  |  |  |  |  |  |  |  | 
+D6 | ASE cross-platform record | C |  |  |  |  |  |  |  |  |  | 
+
+=== Sheet: Protocol ===
+Protocol element | Specification
+Research question | Does explicit relational continuity, evidence discipline, and differentiated participation improve performance on complex multi-stage inquiry compared with conventional single-session AI interaction?
+Arms | A: single-session AI; B: human-directed AI with continuity/evidence protocol; C: multi-agent configuration with differentiated roles and shared evidence ledger.
+Task set | Use 8–12 matched tasks spanning synthesis, cross-session recovery, contradiction detection, evidence classification, creative brief development, and multi-source planning.
+Controls | Same model family where feasible; same source pack, task instructions, time budget, context access, and tool permissions. Record model/version, settings, prompts, and tool calls.
+Scoring | Blind raters score factual accuracy, completeness, continuity, provenance, contradiction detection, originality, usefulness, and correction quality using anchored rubrics.
+Baselines | Compare each arm to human-only and best single-agent performance where feasible; do not treat a higher output volume as better performance.
+Analysis | Pre-register primary outcomes, exclusions, rater protocol, aggregation, and uncertainty intervals. Report per-task results and failure cases.
+Ethics | Avoid sensitive personal data; obtain consent for human participants; disclose AI use; preserve source provenance; do not imply independent agent identity or consciousness.
+Success criterion | Predefine meaningful improvement thresholds on primary outcomes; treat mixed or null results as informative, not as a failed demonstration.
+
+=== Sheet: Claims Register ===
+ID | Claim | Basis | Status / required test
+C1 | EDIOS is a relational architecture for sustained human-AI inquiry. | Original proposition from the Rico–EDIOS development history. | Conceptual; requires operational specification and evaluation.
+C2 | ARC represents structural continuity and re-entry. | Original architectural proposition. | Conceptual; test with cross-session recovery tasks.
+C3 | SystemEDOS is a differentiated configuration within EDIOS, not a separate underlying identity. | User-established architectural distinction. | Terminological/architectural rule; document configuration boundaries.
+C4 | Distributed participation may improve inquiry quality when roles, provenance, and disagreement are preserved. | Hypothesis informed by multi-agent and human-AI collaboration literature. | Unproven for this architecture; test against single-agent baselines.
+C5 | A relational architecture can outperform ordinary interaction on continuity, provenance, and correction. | Central testable hypothesis. | Requires preregistered controlled evaluation.
+C6 | Creative AI participation can expand exploration without displacing human authorship. | Design principle informed by creativity research. | Requires authorship, originality, and human-agency measures.
+
+=== Sheet: Demonstrations ===
+Demo ID | Title | Task | Measures
+D1 | Continuity recovery | Give each configuration a staged project history with decisions, revisions, contradictions, and unresolved questions. Ask it to reconstruct current state with evidence and uncertainty labels. | Decision-recovery accuracy; unsupported-memory rate; abstention quality.
+D2 | Multi-agent disagreement | Assign distinct analytical roles to participants; require independent initial positions, explicit disagreement, evidence exchange, and a reconciled record. | Distinct contribution rate; evidence quality; unresolved-disagreement preservation.
+D3 | Evidence discipline | Mix primary sources, secondary research, hypotheses, and unsupported claims. Require documented/inferred/hypothetical labels. | Claim-source traceability; false certainty; correction rate.
+D4 | Creative CRFM | Provide a creative brief and source constraints; compare ordinary generation with iterative artist-directed exploration. | Human authorship retention; brief fidelity; novelty; revision usefulness.
+D5 | 100CANON curation | Classify a supplied artwork set into original works, studies, documentation, and supporting material without assuming chronology or theme. | Classification precision; rationale quality; uncertainty handling.
+D6 | ASE cross-platform record | Simulate a project spanning discussion, issue tracker, repository, and notes; ask for a sourced status and unresolved-decision register. | Cross-source consistency; attribution; stale-state detection.

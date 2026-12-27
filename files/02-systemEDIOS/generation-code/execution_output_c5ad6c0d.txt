@@ -1,0 +1,13 @@
+---------------------------------------------------------------------------
+ValueError                                Traceback (most recent call last)
+Cell In[1], line 194
+    190 wb=Workbook()
+    191 ws=wb.active; ws.title="RIC-01 Scorecard"
+    192 headers=["Task ID","Task / Scenario","Configuration","Factual accuracy (1-5)","Continuity (1-5)","Contradiction detection (1-5)","Provenance (1-5)","Reasoning (1-5)","Originality (1-5)","Human agency (1-5)","Time (min)","Unsupported claims (#)","Notes / evidence"]
+    193 ws.append(headers)
+--> 194 for d_id, title, task, measure in demos:
+    195     for arm in ["A","B","C"]:
+    196         ws.append([d_id,title,arm,"","","","","","","","","", ""])
+    197 for col in range(1,len(headers)+1):
+
+ValueError: not enough values to unpack (expected 4, got 3)

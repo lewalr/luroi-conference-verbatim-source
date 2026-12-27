@@ -1,0 +1,6 @@
+Verified files:
+01_Research_and_Examination_Dossier.pdf: OK · 13,952 bytes
+02_Conference_Presentation.pptx: OK · 45,617 bytes
+03_RIC01_Evaluation_Workbook.xlsx: OK · 10,465 bytes
+README_and_Source_Register.md: OK · 3,585 bytes
+BEYOND_THE_MODEL_Conference_Package.zip: OK · 57,129 bytes

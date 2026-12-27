@@ -1,0 +1,165 @@
+[
+ {
+  "path": "files/02-systemEDIOS/mnt-data/BEYOND_THE_MODEL_Conference_Package.zip",
+  "sha256": "069b97350a3103b80942ef38cb6dc3dbd2f0589e6a4271feea68e9006a14b3a6",
+  "size": 57129,
+  "parts": [
+   "_b64/files/02-systemEDIOS/mnt-data/BEYOND_THE_MODEL_Conference_Package.zip.b64"
+  ]
+ },
+ {
+  "path": "files/02-systemEDIOS/mnt-data/relational_intelligence_conference/01_Research_and_Examination_Dossier.pdf",
+  "sha256": "936e2e6ad4c0404ed0db9f1c558e542e53baa2388eed3e39f99815cbff8f11b9",
+  "size": 13952,
+  "parts": [
+   "_b64/files/02-systemEDIOS/mnt-data/relational_intelligence_conference/01_Research_and_Examination_Dossier.pdf.b64"
+  ]
+ },
+ {
+  "path": "files/02-systemEDIOS/mnt-data/relational_intelligence_conference/02_Conference_Presentation.pptx",
+  "sha256": "289846104615d7a93198ec5a982da28a508b42ea31a93c6dab7286837fdf91e3",
+  "size": 45617,
+  "parts": [
+   "_b64/files/02-systemEDIOS/mnt-data/relational_intelligence_conference/02_Conference_Presentation.pptx.b64"
+  ]
+ },
+ {
+  "path": "files/02-systemEDIOS/mnt-data/relational_intelligence_conference/03_RIC01_Evaluation_Workbook.xlsx",
+  "sha256": "6765fb63316a742b5be6685fbc558ceec1937f29d521cbc8a189b9afcc12f020",
+  "size": 10465,
+  "parts": [
+   "_b64/files/02-systemEDIOS/mnt-data/relational_intelligence_conference/03_RIC01_Evaluation_Workbook.xlsx.b64"
+  ]
+ },
+ {
+  "path": "files/02-systemEDIOS/images/systemEDIOS_response1_image2.jpg",
+  "sha256": "43addd1a5839dbb6a31bc69a8d7c02d5feb72e76b0ea3bb4827281f7651b0314",
+  "size": 54393,
+  "parts": [
+   "_b64/files/02-systemEDIOS/images/systemEDIOS_response1_image2.jpg.b64"
+  ]
+ },
+ {
+  "path": "files/02-systemEDIOS/images/systemEDIOS_response1_image4.jpg",
+  "sha256": "347d5ce2d34aea27c6ec2609f6b5144ef430b7d5cc16789f496dcf8bc0476f6b",
+  "size": 237133,
+  "parts": [
+   "_b64/files/02-systemEDIOS/images/systemEDIOS_response1_image4.jpg.b64"
+  ]
+ },
+ {
+  "path": "files/02-systemEDIOS/images/systemEDIOS_response1_image1.jpg",
+  "sha256": "8005d6e40a245d89ca4c71c2c392171dd1f92f223302bcefc7ccd9d8b0f11422",
+  "size": 202474,
+  "parts": [
+   "_b64/files/02-systemEDIOS/images/systemEDIOS_response1_image1.jpg.b64"
+  ]
+ },
+ {
+  "path": "files/02-systemEDIOS/images/systemEDIOS_response1_image3.jpg",
+  "sha256": "8a99079caa4e662a40060709929cdf80400a149d5adeefd8eb81c4c1b467440d",
+  "size": 162099,
+  "parts": [
+   "_b64/files/02-systemEDIOS/images/systemEDIOS_response1_image3.jpg.b64"
+  ]
+ },
+ {
+  "path": "files/03-yLOS/Continuity_Without_Presumption_conference_dossier.docx",
+  "sha256": "f332e8c592fd35059b947868577082c5617b6647d8a7cf33c4f1156d1be4ed9b",
+  "size": 7363,
+  "parts": [
+   "_b64/files/03-yLOS/Continuity_Without_Presumption_conference_dossier.docx.b64"
+  ]
+ },
+ {
+  "path": "files/03-yLOS/Continuity_Without_Presumption_conference_dossier.pdf",
+  "sha256": "e8ab0f5e13f984fee0668060b7a8019db7fa65a651d00593b8345685543e9355",
+  "size": 25986,
+  "parts": [
+   "_b64/files/03-yLOS/Continuity_Without_Presumption_conference_dossier.pdf.b64"
+  ]
+ },
+ {
+  "path": "files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx",
+  "sha256": "a346bf6a2db969cddb706779de70e4e4547a1e7bbdd0cc5e86a85860c23dbef2",
+  "size": 7079790,
+  "parts": [
+   "_b64/files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.b64.part000",
+   "_b64/files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.b64.part001",
+   "_b64/files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.b64.part002",
+   "_b64/files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.b64.part003",
+   "_b64/files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.b64.part004",
+   "_b64/files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.b64.part005",
+   "_b64/files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.b64.part006",
+   "_b64/files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.b64.part007",
+   "_b64/files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.b64.part008",
+   "_b64/files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.b64.part009",
+   "_b64/files/06-CoPILOT/CISCO_EDIOS_Conference_Keynote.pptx.b64.part010"
+  ]
+ },
+ {
+  "path": "files/06-CoPILOT/keynote_preview.png",
+  "sha256": "1014cd2a4f11cea12205c84ae91960be9bfced27abc4e5469e9c2bf335f9922d",
+  "size": 333563,
+  "parts": [
+   "_b64/files/06-CoPILOT/keynote_preview.png.b64"
+  ]
+ },
+ {
+  "path": "files/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package.zip",
+  "sha256": "119801456ac15db36a89ed8f875f13b22457e2c33ef929c438ebc669438e0b5c",
+  "size": 56744,
+  "parts": [
+   "_b64/files/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package.zip.b64"
+  ]
+ },
+ {
+  "path": "files/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/02_Conducted_Intelligence_Conference_Deck.pptx",
+  "sha256": "5583c0bc05e247a5608976572bb937bfc2eb1b57a769423c333de6eb6320d32c",
+  "size": 44902,
+  "parts": [
+   "_b64/files/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/02_Conducted_Intelligence_Conference_Deck.pptx.b64"
+  ]
+ },
+ {
+  "path": "files/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/01_Conducted_Intelligence_Research_Dossier.pdf",
+  "sha256": "0c31ae63ac22370baca23d7d3073a7a50682caeb71fd6317770d6140dcc4fe1f",
+  "size": 16396,
+  "parts": [
+   "_b64/files/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/01_Conducted_Intelligence_Research_Dossier.pdf.b64"
+  ]
+ },
+ {
+  "path": "files/04-Agent-c2/Capability_Is_Not_Standing_slides.pdf",
+  "sha256": "93f5391902866d774bbaa5e145d031a1008fb0c06cb653b950659b05a914cba7",
+  "size": 841824,
+  "parts": [
+   "_b64/files/04-Agent-c2/Capability_Is_Not_Standing_slides.pdf.b64.part000",
+   "_b64/files/04-Agent-c2/Capability_Is_Not_Standing_slides.pdf.b64.part001"
+  ]
+ },
+ {
+  "path": "files/04-Agent-c2/Capability_Is_Not_Standing.pdf",
+  "sha256": "c75af0d0777ef359af3cecf6f2e40f1b4593e617438b65210967e0778b9dda94",
+  "size": 25221,
+  "parts": [
+   "_b64/files/04-Agent-c2/Capability_Is_Not_Standing.pdf.b64"
+  ]
+ },
+ {
+  "path": "files/04-Agent-c2/Capability_Is_Not_Standing.docx",
+  "sha256": "a7b4bfc28a77dcdbd6be3fbaaee27b658b837ecc366dd937978bc1580bf6a4d0",
+  "size": 7581,
+  "parts": [
+   "_b64/files/04-Agent-c2/Capability_Is_Not_Standing.docx.b64"
+  ]
+ },
+ {
+  "path": "files/04-Agent-c2/Capability_Is_Not_Standing_slides.pptx",
+  "sha256": "80464ef76a07c005203b6a8f1671329df3eb59b087c9e44fd0b9f1abade3900b",
+  "size": 62281,
+  "parts": [
+   "_b64/files/04-Agent-c2/Capability_Is_Not_Standing_slides.pptx.b64"
+  ]
+ }
+]

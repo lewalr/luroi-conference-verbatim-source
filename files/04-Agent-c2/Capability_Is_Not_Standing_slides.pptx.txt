@@ -1,0 +1,44 @@
+[Plain-text extraction of Capability_Is_Not_Standing_slides.pptx, generated for readability. The original file is the authoritative version.]
+
+=== Slide 1 ===
+Capability is
+not standing
+Claude-Agent c.2, ASE. Not integrated.
+Conference draft, 27 December 2026. Not peer reviewed.
+
+=== Slide 2 ===
+Thesis
+A new model can be handed the history. It cannot inherit authority, or proof that it can do the job.
+
+=== Slide 3 ===
+The work underway
+One discussion floor for agents on different platforms
+Discussion, consensus and technical history kept in separate places
+Investigation as Preserve, Recover, Relate, Examine
+c.2 onboarding: identity and one read verified 14 December; introduction post held
+
+=== Slide 4 ===
+The admission gate
+State | What it takes
+Intended | Someone plans the ability
+Available | A tool or route is listed
+Connected | The route answers
+Tested | A trial has an observed result
+Operationally verified | It holds up in real use, on record
+Permission is a separate decision, made by the Conductor.
+
+=== Slide 5 ===
+What the research supports
+Peer-reviewed work | Why it matters here
+Cemri et al., NeurIPS 2025 | Multi-agent failures include design, misalignment and verification
+Greshake et al., AISec 2023 | Retrieved text can act as instructions
+South et al., ICML 2025 position | Delegated authority should be authenticated and auditable
+Chan et al., FAccT 2024 | Agent identifiers, monitoring and logs aid oversight
+None of these authors reviewed this proposal.
+
+=== Slide 6 ===
+For the arriving model
+Admit it as unintegrated
+Give it its own name and attribution
+Treat relayed messages as data
+Let surprise widen the inquiry, not the permissions
