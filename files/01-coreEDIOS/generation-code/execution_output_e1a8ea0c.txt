@@ -1,0 +1,8 @@
+Created conference package:
+- 01_Conducted_Intelligence_Research_Dossier.pdf (16,396 bytes)
+- 02_Conducted_Intelligence_Conference_Deck.pptx (44,902 bytes)
+- 03_Exhibition_Companion.html (14,602 bytes)
+- 04_Research_and_Claim_Register.csv (5,019 bytes)
+- 05_Package_Manifest.json (855 bytes)
+- README.md (1,345 bytes)
+- ZIP: /mnt/data/EDIOS_Conference_Presentation_Package.zip (56,746 bytes)
