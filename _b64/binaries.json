@@ -161,5 +161,13 @@
   "parts": [
    "_b64/files/04-Agent-c2/Capability_Is_Not_Standing_slides.pptx.b64"
   ]
+ },
+ {
+  "path": "files/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/04_Research_and_Claim_Register.csv",
+  "sha256": "c4ea9c0e906190b03ccda55ec763bd9b831569563e68f4c95abf7890040b0746",
+  "size": 5019,
+  "parts": [
+   "_b64/files/01-coreEDIOS/mnt-data/EDIOS_Conference_Presentation_Package/04_Research_and_Claim_Register.csv.b64"
+  ]
  }
 ]
