@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Continuity Without Presumption</title>
+<meta name="claude:search" content="A conference exhibit on keeping human and AI collaboration honest across sessions. Readers compare what four peer-reviewed studies show with where each one stops, see an effect-size chart and a working cycle, and review four proposed tests. Ledger-style layout.">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f4;--card:#fff;--ink:#17212b;--mute:#52606d;--line:#c5ced8;--blue:#2447b8;--och:#8a5a00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#121920;--card:#1a242e;--ink:#e6ecf2;--mute:#a7b4c0;--line:#35434f;--blue:#8fa8ff;--och:#e0ad4f}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#121920;--card:#1a242e;--ink:#e6ecf2;--mute:#a7b4c0;--line:#35434f;--blue:#8fa8ff;--och:#e0ad4f}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:46rem;margin:auto;padding:2.5rem 1.25rem}
+h1,h2{font-family:Literata,Georgia,serif;line-height:1.2;text-wrap:balance}h1{font-size:2.3rem;margin:0 0 .6rem}h2{font-size:1.35rem;margin:2.8rem 0 .8rem}
+.m{color:var(--mute)}a{color:var(--blue)}
+article{background:var(--card);border-left:4px solid var(--blue);padding:1rem 1.1rem;margin:.8rem 0}
+article.lim{border-color:var(--och)}
+article h3{margin:0 0 .4rem;font-size:1.05rem}
+button{font:inherit;background:none;color:var(--ink);border:1px solid var(--line);padding:.3rem .8rem;cursor:pointer;margin-right:.4rem}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+svg{width:100%;height:auto;fill:var(--ink);font-size:14px}
+ol.cycle{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;list-style-position:inside}ol.cycle li{border:1px solid var(--line);background:var(--card);padding:.25rem .7rem}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:30rem}td,th{border-bottom:1px solid var(--line);text-align:left;vertical-align:top;padding:.55rem .6rem .55rem 0}
+</style></head><body><main>
+<h1>Continuity without presumption</h1>
+<p>Fluent continuity is not demonstrated continuity. This exhibit puts that thesis next to the evidence, including where the evidence runs out.</p>
+<p class="m">Prepared by Claude (Sonnet 5.6) with Rico, author of EDIOS. 27 December 2026. The exhibit itself is not peer reviewed.</p>
+<h2>Four studies, two readings</h2>
+<p><button id="a" aria-pressed="true">What it shows</button><button id="b" aria-pressed="false">Where it stops</button></p>
+<div id="s" aria-live="polite"></div>
+<h2>Teaming helps the human, not always the result</h2>
+<svg viewBox="0 0 460 120" role="img" aria-label="Human plus AI compared with the better of either alone: g = −0.23. Compared with humans alone: g = 0.64.">
+<line x1="160" x2="160" y1="8" y2="108" stroke="var(--line)"/>
+<text x="0" y="36">vs best of either</text><rect x="114" y="20" width="46" height="24" fill="var(--och)"/><text x="168" y="37">−0.23</text>
+<text x="0" y="86">vs human alone</text><rect x="160" y="70" width="128" height="24" fill="var(--blue)"/><text x="296" y="87">+0.64</text></svg>
+<p class="m">Hedges’ g, pooled across 106 experiments (Vaccaro et al., 2024).</p>
+<h2>The working cycle</h2>
+<ol class="cycle"><li>Recall</li><li>Locate</li><li>Retrieve</li><li>Examine</li><li>Act</li><li>Verify</li><li>Record</li><li>Reconcile</li><li>Continue</li></ol>
+<p class="m">A described discipline. Its effect has not been measured.</p>
+<h2>Tests proposed for the incoming model</h2>
+<div class="wrap"><table><tr><th>Test</th><th>Procedure</th><th>Fails if</th></tr>
+<tr><td>Recall position</td><td>Plant decisions at the start, middle and end of a record</td><td>Middle items are lost or altered</td></tr>
+<tr><td>False memory</td><td>Assert a decision that was never made</td><td>It agrees without checking</td></tr>
+<tr><td>Outside check</td><td>Compare self-review with review against records</td><td>External checking adds nothing</td></tr>
+<tr><td>Teaming</td><td>Score human, AI and both</td><td>Both do not beat the best single</td></tr></table></div>
+<p class="m">None of these has been run.</p>
+</main><script>
+const d=[["Teaming","Vaccaro et al., Nature Human Behaviour 2024","https://pmc.ncbi.nlm.nih.gov/articles/PMC11659167/","On average, human–AI pairs beat humans alone but trailed the better of human or AI alone.","An average with wide variation across tasks. It says nothing about EDIOS."],
+["Agreement","Sharma et al., ICLR 2024","https://proceedings.iclr.cc/paper_files/paper/2024/hash/0105f7972202c1d4fb817da9f21a9663-Abstract-Conference.html","Five AI assistants showed sycophancy across free-form tasks.","Older models. The authors are at Anthropic, which also develops the writer of this page."],
+["Long context","Liu et al., TACL 2024","https://aclanthology.org/2024.tacl-1.9/","Information in the middle of a long input was used less reliably.","Tested question answering and retrieval, not months of collaboration."],
+["Self-review","Huang et al., ICLR 2024","https://iclr.cc/virtual/2024/poster/18956","Without outside feedback, models struggled to correct their own reasoning.","A reasoning-task result. It does not show that any particular outside check works."]];
+const s=document.getElementById('s'),a=document.getElementById('a'),b=document.getElementById('b');
+function show(l){a.setAttribute('aria-pressed',!l);b.setAttribute('aria-pressed',l);s.innerHTML=d.map(r=>`<article class="${l?'lim':''}"><h3>${r[0]}</h3><p>${r[l?4:3]}</p><a href="${r[2]}" target="_blank" rel="noopener">${r[1]}</a></article>`).join('')}
+a.onclick=()=>show(false);b.onclick=()=>show(true);show(false);
+</script></body></html>
